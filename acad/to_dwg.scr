@@ -1,0 +1,4 @@
+(setq n (getvar "DWGNAME"))
+(setq b (strcat (getvar "DWGPREFIX") "..\\dwg\\" (substr n 1 (- (strlen n) 4))))
+_.ZOOM _E
+(command "_.SAVEAS" "2018" (strcat b ".dwg"))
