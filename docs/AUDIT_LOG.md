@@ -26,3 +26,13 @@ Status: verified / finding / open.
 - verified: all 7 DWGs opened in the running AutoCAD Electrical via COM (Documents list confirmed); Drawing1 and "Two-Storey 2BR House.dwg" left open and untouched. My scheduled tasks (BSERTBuild, BSERTOpen, BSERTShot) were deleted afterwards.
 - open: a screen capture from the VM came back stale (clock 30 min behind), so there is no live screenshot of the AutoCAD window; the PDFs are AutoCAD's own plot output.
 - open: sheets use plain AutoCAD entities on NCS layers, not AutoCAD Electrical schematic components (no wire numbers, component tags or project .wdp yet).
+
+## 2026-12-09, full check requested by the user ("check if all manuscript related files are good")
+- verified: `BSERT_peer_review_submission`: 21 of 24 files match SHA256SUMS.txt. The other 3 (Supplementary PDF, SUBMISSION_METADATA.md, SUBMISSION_README.md) are iCloud-only placeholders on this Mac and would not download (reads hang), so they were verified through their copies in BSERT_peer_review_submission.zip, which match SHA256SUMS.txt.
+- verified: both zips (peer review, ScholarOne) test with no errors; the ScholarOne folder matches its zip (Supplementary PDF iCloud-only, zip copy OK).
+- verified: no file in Publication/Electrical outside autocad-drawings was modified on 2026-12-09.
+- verified: drawing files identical by SHA-256 on the Mac, in GitHub (clean, in sync) and in the VM build folder; Windows `Documents\BSERT Drawings` PDFs match by hash; its DWGs are locked open in AutoCAD, so checked by size and timestamp (identical, not modified since the build).
+- verified: AutoCAD AUDIT on all 7 DWGs: 0 errors found, 0 fixed. All 7 PDFs parse (pdfinfo), 36 x 24 in.
+- verified: `tools/check_values.py`: 117 of 117 key values from Tables 1-4 and Figures 1, 2, 4, 5, 6, 8 found in the plotted PDF text; 27 arithmetic checks of the manuscript's own numbers pass (service currents, spare %, Art. 700/701/702 sums, generator kVA, HP-1 load and current, 2.44% feeder allocation).
+- note: Table 1 standard-method parts (352.8 + 226.4) add to 579.2 while the total is 579.3; consistent with rounding of unrounded parts (about 579.27), which also gives the paper's "about 2.8 kVA" over 576.4. Not an error.
+- open: many files in Publication/Electrical are iCloud-only (including most of probabilistic-service-margin and its .git folder); reading them hangs on this connection.
