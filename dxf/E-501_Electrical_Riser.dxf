@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUUPDATE
  40
@@ -553,7 +553,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-15A
+15C
   9
 $SURFTAB1
  70
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{7B370FE5-3E83-4EF8-A94E-10CC292CC94D}
+{DD4AE501-74FC-45CF-B14E-12EA2E8D02CE}
   9
 $VERSIONGUID
   2
-{D65E8D4D-D6A4-405B-AAF2-17D33D108407}
+{1F8A4984-5427-4042-9EE9-CF56E762619C}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -2761,7 +2761,7 @@ A-ROOM-ZONE
  62
 8
   6
-HIDDEN
+DASHED2
 370
 25
 390
@@ -3575,7 +3575,7 @@ ETXT
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -3603,7 +3603,7 @@ ETXT-B
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -3673,7 +3673,7 @@ ACAD
   0
 APPID
   5
-157
+159
 330
 3
 100
@@ -3687,7 +3687,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-158
+15A
 330
 3
 100
@@ -5846,6 +5846,8 @@ AcDbText
 ROOF
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -5882,6 +5884,8 @@ AcDbText
 +87'-6"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -5944,6 +5948,8 @@ AcDbText
 LEVEL 8
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -5980,6 +5986,8 @@ AcDbText
 +77'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6042,6 +6050,8 @@ AcDbText
 LEVEL 7
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6078,6 +6088,8 @@ AcDbText
 +66'-6"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6140,6 +6152,8 @@ AcDbText
 LEVEL 6
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6176,6 +6190,8 @@ AcDbText
 +56'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6238,6 +6254,8 @@ AcDbText
 LEVEL 5
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6274,6 +6292,8 @@ AcDbText
 +45'-6"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6336,6 +6356,8 @@ AcDbText
 LEVEL 4
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6372,6 +6394,8 @@ AcDbText
 +35'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6434,6 +6458,8 @@ AcDbText
 LEVEL 3
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6470,6 +6496,8 @@ AcDbText
 +24'-6"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6532,6 +6560,8 @@ AcDbText
 LEVEL 2
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6568,6 +6598,8 @@ AcDbText
 +14'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6630,6 +6662,8 @@ AcDbText
 GROUND
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6666,6 +6700,8 @@ AcDbText
 +0'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6728,6 +6764,8 @@ AcDbText
 CELLAR
   7
 ETXT-B
+ 41
+0.82
  72
 2
  11
@@ -6764,6 +6802,8 @@ AcDbText
 -11'-0"
   7
 ETXT
+ 41
+0.82
  72
 2
  11
@@ -6834,6 +6874,8 @@ AcDbText
 Corridor ERV and make-up air units · elevator overhead
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6895,13 +6937,39 @@ AcDbLine
  11
 5.050000000000001
  21
+6.2875000000000005
+ 31
+0.0
+  0
+LINE
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+E-POWR-NORM
+370
+140
+100
+AcDbLine
+ 10
+5.050000000000001
+ 20
+4.7
+ 30
+0.0
+ 11
+5.050000000000001
+ 21
 4.3625
  31
 0.0
   0
 TEXT
   5
-C4
+C5
 330
 17
 100
@@ -6924,6 +6992,8 @@ DWELLING FEEDER RISER
 90.0
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -6939,7 +7009,7 @@ AcDbText
   0
 LINE
   5
-C5
+C6
 330
 17
 100
@@ -6959,13 +7029,39 @@ AcDbLine
  11
 11.05
  21
+6.2875000000000005
+ 31
+0.0
+  0
+LINE
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+E-POWR-EMER
+370
+140
+100
+AcDbLine
+ 10
+11.05
+ 20
+4.7
+ 30
+0.0
+ 11
+11.05
+ 21
 4.3625
  31
 0.0
   0
 TEXT
   5
-C6
+C8
 330
 17
 100
@@ -6988,6 +7084,8 @@ LIFE SAFETY RISER
 90.0
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7003,7 +7101,7 @@ AcDbText
   0
 TEXT
   5
-C7
+C9
 330
 17
 100
@@ -7024,82 +7122,12 @@ AcDbText
 route
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
 16.8125
- 21
-19.2375
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-C8
-330
-17
-100
-AcDbEntity
-  8
-E-ANNO-TEXT
-100
-AcDbText
- 10
-18.375
- 20
-19.637500000000003
- 30
-0.0
- 40
-0.21250000000000002
-  1
-100 A governing
-  7
-ETXT-B
- 72
-1
- 11
-18.375
- 21
-19.637500000000003
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-C9
-330
-17
-100
-AcDbEntity
-  8
-E-ANNO-TEXT
-100
-AcDbText
- 10
-18.375
- 20
-19.2375
- 30
-0.0
- 40
-0.21250000000000002
-  1
-feeder, 2 BR
-  7
-ETXT-B
- 72
-1
- 11
-18.375
  21
 19.2375
  31
@@ -7121,6 +7149,82 @@ E-ANNO-TEXT
 100
 AcDbText
  10
+18.375
+ 20
+19.637500000000003
+ 30
+0.0
+ 40
+0.21250000000000002
+  1
+100 A governing
+  7
+ETXT-B
+ 41
+0.82
+ 72
+1
+ 11
+18.375
+ 21
+19.637500000000003
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+E-ANNO-TEXT
+100
+AcDbText
+ 10
+18.375
+ 20
+19.2375
+ 30
+0.0
+ 40
+0.21250000000000002
+  1
+feeder, 2 BR
+  7
+ETXT-B
+ 41
+0.82
+ 72
+1
+ 11
+18.375
+ 21
+19.2375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+E-ANNO-TEXT
+100
+AcDbText
+ 10
 19.875
  20
 19.2375
@@ -7132,6 +7236,8 @@ AcDbText
 125 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7147,7 +7253,7 @@ AcDbText
   0
 LINE
   5
-CB
+CD
 330
 17
 100
@@ -7173,7 +7279,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-CC
+CE
 330
 17
 100
@@ -7207,7 +7313,7 @@ AcDbPolyline
   0
 TEXT
   5
-CD
+CF
 330
 17
 100
@@ -7228,6 +7334,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7243,7 +7351,7 @@ AcDbText
   0
 TEXT
   5
-CE
+D0
 330
 17
 100
@@ -7264,6 +7372,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7279,7 +7389,7 @@ AcDbText
   0
 LINE
   5
-CF
+D1
 330
 17
 100
@@ -7305,7 +7415,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-D0
+D2
 330
 17
 100
@@ -7339,7 +7449,7 @@ AcDbPolyline
   0
 TEXT
   5
-D1
+D3
 330
 17
 100
@@ -7360,6 +7470,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7375,7 +7487,7 @@ AcDbText
   0
 TEXT
   5
-D2
+D4
 330
 17
 100
@@ -7396,6 +7508,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7411,7 +7525,7 @@ AcDbText
   0
 TEXT
   5
-D3
+D5
 330
 17
 100
@@ -7432,6 +7546,8 @@ AcDbText
 150 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -7445,7 +7561,7 @@ AcDbText
   0
 TEXT
   5
-D4
+D6
 330
 17
 100
@@ -7466,6 +7582,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -7479,7 +7597,7 @@ AcDbText
   0
 TEXT
   5
-D5
+D7
 330
 17
 100
@@ -7500,6 +7618,8 @@ AcDbText
 1/0
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -7513,7 +7633,7 @@ AcDbText
   0
 LINE
   5
-D6
+D8
 330
 17
 100
@@ -7539,7 +7659,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-D7
+D9
 330
 17
 100
@@ -7573,7 +7693,7 @@ AcDbPolyline
   0
 TEXT
   5
-D8
+DA
 330
 17
 100
@@ -7594,6 +7714,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7609,7 +7731,7 @@ AcDbText
   0
 TEXT
   5
-D9
+DB
 330
 17
 100
@@ -7630,6 +7752,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7645,7 +7769,7 @@ AcDbText
   0
 LINE
   5
-DA
+DC
 330
 17
 100
@@ -7671,7 +7795,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-DB
+DD
 330
 17
 100
@@ -7705,7 +7829,7 @@ AcDbPolyline
   0
 TEXT
   5
-DC
+DE
 330
 17
 100
@@ -7726,6 +7850,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7741,7 +7867,7 @@ AcDbText
   0
 TEXT
   5
-DD
+DF
 330
 17
 100
@@ -7762,6 +7888,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7777,7 +7905,7 @@ AcDbText
   0
 TEXT
   5
-DE
+E0
 330
 17
 100
@@ -7798,6 +7926,8 @@ AcDbText
 140 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -7811,7 +7941,7 @@ AcDbText
   0
 TEXT
   5
-DF
+E1
 330
 17
 100
@@ -7832,6 +7962,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -7845,7 +7977,7 @@ AcDbText
   0
 TEXT
   5
-E0
+E2
 330
 17
 100
@@ -7866,6 +7998,8 @@ AcDbText
 1/0
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -7879,7 +8013,7 @@ AcDbText
   0
 LINE
   5
-E1
+E3
 330
 17
 100
@@ -7905,7 +8039,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-E2
+E4
 330
 17
 100
@@ -7939,7 +8073,7 @@ AcDbPolyline
   0
 TEXT
   5
-E3
+E5
 330
 17
 100
@@ -7960,6 +8094,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7975,7 +8111,7 @@ AcDbText
   0
 TEXT
   5
-E4
+E6
 330
 17
 100
@@ -7996,6 +8132,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8011,7 +8149,7 @@ AcDbText
   0
 LINE
   5
-E5
+E7
 330
 17
 100
@@ -8037,7 +8175,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-E6
+E8
 330
 17
 100
@@ -8071,7 +8209,7 @@ AcDbPolyline
   0
 TEXT
   5
-E7
+E9
 330
 17
 100
@@ -8092,6 +8230,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8107,7 +8247,7 @@ AcDbText
   0
 TEXT
   5
-E8
+EA
 330
 17
 100
@@ -8128,6 +8268,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8143,7 +8285,7 @@ AcDbText
   0
 TEXT
   5
-E9
+EB
 330
 17
 100
@@ -8164,6 +8306,8 @@ AcDbText
 129 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -8177,7 +8321,7 @@ AcDbText
   0
 TEXT
   5
-EA
+EC
 330
 17
 100
@@ -8198,6 +8342,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -8211,7 +8357,7 @@ AcDbText
   0
 TEXT
   5
-EB
+ED
 330
 17
 100
@@ -8232,6 +8378,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -8245,7 +8393,7 @@ AcDbText
   0
 LINE
   5
-EC
+EE
 330
 17
 100
@@ -8271,7 +8419,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-ED
+EF
 330
 17
 100
@@ -8305,7 +8453,7 @@ AcDbPolyline
   0
 TEXT
   5
-EE
+F0
 330
 17
 100
@@ -8326,6 +8474,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8341,7 +8491,7 @@ AcDbText
   0
 TEXT
   5
-EF
+F1
 330
 17
 100
@@ -8362,6 +8512,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8377,7 +8529,7 @@ AcDbText
   0
 LINE
   5
-F0
+F2
 330
 17
 100
@@ -8403,7 +8555,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-F1
+F3
 330
 17
 100
@@ -8437,7 +8589,7 @@ AcDbPolyline
   0
 TEXT
   5
-F2
+F4
 330
 17
 100
@@ -8458,6 +8610,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8473,7 +8627,7 @@ AcDbText
   0
 TEXT
   5
-F3
+F5
 330
 17
 100
@@ -8494,6 +8648,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8509,7 +8665,7 @@ AcDbText
   0
 TEXT
   5
-F4
+F6
 330
 17
 100
@@ -8530,6 +8686,8 @@ AcDbText
 118 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -8543,7 +8701,7 @@ AcDbText
   0
 TEXT
   5
-F5
+F7
 330
 17
 100
@@ -8564,6 +8722,8 @@ AcDbText
 No. 2
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -8577,7 +8737,7 @@ AcDbText
   0
 TEXT
   5
-F6
+F8
 330
 17
 100
@@ -8598,6 +8758,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -8611,7 +8773,7 @@ AcDbText
   0
 LINE
   5
-F7
+F9
 330
 17
 100
@@ -8637,7 +8799,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-F8
+FA
 330
 17
 100
@@ -8671,7 +8833,7 @@ AcDbPolyline
   0
 TEXT
   5
-F9
+FB
 330
 17
 100
@@ -8692,6 +8854,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8707,7 +8871,7 @@ AcDbText
   0
 TEXT
   5
-FA
+FC
 330
 17
 100
@@ -8728,6 +8892,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8743,7 +8909,7 @@ AcDbText
   0
 LINE
   5
-FB
+FD
 330
 17
 100
@@ -8769,7 +8935,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-FC
+FE
 330
 17
 100
@@ -8803,7 +8969,7 @@ AcDbPolyline
   0
 TEXT
   5
-FD
+FF
 330
 17
 100
@@ -8824,6 +8990,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8839,7 +9007,7 @@ AcDbText
   0
 TEXT
   5
-FE
+100
 330
 17
 100
@@ -8860,6 +9028,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8875,7 +9045,7 @@ AcDbText
   0
 TEXT
   5
-FF
+101
 330
 17
 100
@@ -8896,6 +9066,8 @@ AcDbText
 108 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -8909,7 +9081,7 @@ AcDbText
   0
 TEXT
   5
-100
+102
 330
 17
 100
@@ -8930,6 +9102,8 @@ AcDbText
 No. 2
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -8943,7 +9117,7 @@ AcDbText
   0
 TEXT
   5
-101
+103
 330
 17
 100
@@ -8964,6 +9138,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -8977,7 +9153,7 @@ AcDbText
   0
 LINE
   5
-102
+104
 330
 17
 100
@@ -9003,7 +9179,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-103
+105
 330
 17
 100
@@ -9037,7 +9213,7 @@ AcDbPolyline
   0
 TEXT
   5
-104
+106
 330
 17
 100
@@ -9058,6 +9234,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9073,7 +9251,7 @@ AcDbText
   0
 TEXT
   5
-105
+107
 330
 17
 100
@@ -9094,6 +9272,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9109,7 +9289,7 @@ AcDbText
   0
 LINE
   5
-106
+108
 330
 17
 100
@@ -9135,7 +9315,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-107
+109
 330
 17
 100
@@ -9169,7 +9349,7 @@ AcDbPolyline
   0
 TEXT
   5
-108
+10A
 330
 17
 100
@@ -9190,6 +9370,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9205,7 +9387,7 @@ AcDbText
   0
 TEXT
   5
-109
+10B
 330
 17
 100
@@ -9226,6 +9408,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9241,7 +9425,7 @@ AcDbText
   0
 TEXT
   5
-10A
+10C
 330
 17
 100
@@ -9262,6 +9446,8 @@ AcDbText
 98 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -9275,7 +9461,7 @@ AcDbText
   0
 TEXT
   5
-10B
+10D
 330
 17
 100
@@ -9296,6 +9482,8 @@ AcDbText
 No. 3
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -9309,7 +9497,7 @@ AcDbText
   0
 TEXT
   5
-10C
+10E
 330
 17
 100
@@ -9330,6 +9518,8 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
@@ -9343,7 +9533,7 @@ AcDbText
   0
 LINE
   5
-10D
+10F
 330
 17
 100
@@ -9369,7 +9559,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-10E
+110
 330
 17
 100
@@ -9403,7 +9593,7 @@ AcDbPolyline
   0
 TEXT
   5
-10F
+111
 330
 17
 100
@@ -9424,6 +9614,8 @@ AcDbText
 4 unit panels
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9439,7 +9631,7 @@ AcDbText
   0
 TEXT
   5
-110
+112
 330
 17
 100
@@ -9460,6 +9652,8 @@ AcDbText
 3 × 100 A + 1 × 125 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9475,7 +9669,7 @@ AcDbText
   0
 LINE
   5
-111
+113
 330
 17
 100
@@ -9501,7 +9695,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-112
+114
 330
 17
 100
@@ -9535,7 +9729,7 @@ AcDbPolyline
   0
 TEXT
   5
-113
+115
 330
 17
 100
@@ -9556,6 +9750,8 @@ AcDbText
 Corridor egress lighting
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9571,7 +9767,7 @@ AcDbText
   0
 TEXT
   5
-114
+116
 330
 17
 100
@@ -9592,6 +9788,8 @@ AcDbText
 and exit signs
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9607,7 +9805,7 @@ AcDbText
   0
 TEXT
   5
-115
+117
 330
 17
 100
@@ -9628,6 +9826,8 @@ AcDbText
 87 ft
   7
 ETXT
+ 41
+0.82
  11
 16.625
  21
@@ -9641,7 +9841,7 @@ AcDbText
   0
 TEXT
   5
-116
+118
 330
 17
 100
@@ -9662,6 +9862,8 @@ AcDbText
 No. 3
   7
 ETXT
+ 41
+0.82
  11
 17.9375
  21
@@ -9675,7 +9877,7 @@ AcDbText
   0
 TEXT
   5
-117
+119
 330
 17
 100
@@ -9696,80 +9898,12 @@ AcDbText
 No. 1
   7
 ETXT
+ 41
+0.82
  11
 19.5375
  21
 7.575
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-LWPOLYLINE
-  5
-118
-330
-17
-100
-AcDbEntity
-  8
-E-POWR-NORM
-100
-AcDbPolyline
- 90
-4
- 70
-0
- 10
-4.175
- 20
-18.3875
- 10
-3.7750000000000004
- 20
-18.3875
- 10
-3.7750000000000004
- 20
-14.887500000000001
- 10
-4.175
- 20
-14.887500000000001
-  0
-TEXT
-  5
-119
-330
-17
-100
-AcDbEntity
-  8
-E-ANNO-TEXT
-100
-AcDbText
- 10
-3.5625
- 20
-16.6375
- 30
-0.0
- 40
-0.275
-  1
-No. 1 Cu
- 50
-90.0
-  7
-ETXT-B
- 72
-1
- 11
-3.5625
- 21
-16.6375
  31
 0.0
 100
@@ -9795,6 +9929,78 @@ AcDbPolyline
  10
 4.175
  20
+18.3875
+ 10
+3.7750000000000004
+ 20
+18.3875
+ 10
+3.7750000000000004
+ 20
+14.887500000000001
+ 10
+4.175
+ 20
+14.887500000000001
+  0
+TEXT
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+E-ANNO-TEXT
+100
+AcDbText
+ 10
+3.5625
+ 20
+16.6375
+ 30
+0.0
+ 40
+0.275
+  1
+No. 1 Cu
+ 50
+90.0
+  7
+ETXT-B
+ 41
+0.82
+ 72
+1
+ 11
+3.5625
+ 21
+16.6375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+LWPOLYLINE
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+E-POWR-NORM
+100
+AcDbPolyline
+ 90
+4
+ 70
+0
+ 10
+4.175
+ 20
 14.662500000000001
  10
 3.7750000000000004
@@ -9811,7 +10017,7 @@ AcDbPolyline
   0
 TEXT
   5
-11B
+11D
 330
 17
 100
@@ -9834,6 +10040,8 @@ No. 2 Cu
 90.0
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9849,7 +10057,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-11C
+11E
 330
 17
 100
@@ -9881,7 +10089,7 @@ AcDbPolyline
   0
 TEXT
   5
-11D
+11F
 330
 17
 100
@@ -9904,6 +10112,8 @@ No. 3 Cu
 90.0
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9919,7 +10129,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-11E
+120
 330
 17
 100
@@ -9953,7 +10163,7 @@ AcDbPolyline
   0
 TEXT
   5
-11F
+121
 330
 17
 100
@@ -9974,6 +10184,8 @@ AcDbText
 MSB-1 · 1600 A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9989,7 +10201,7 @@ AcDbText
   0
 TEXT
   5
-120
+122
 330
 17
 100
@@ -10010,6 +10222,8 @@ AcDbText
 meter bank
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10025,7 +10239,7 @@ AcDbText
   0
 TEXT
   5
-121
+123
 330
 17
 100
@@ -10046,6 +10260,8 @@ AcDbText
 HP-1 house panel
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10061,7 +10277,7 @@ AcDbText
   0
 LINE
   5
-122
+124
 330
 17
 100
@@ -10087,7 +10303,7 @@ AcDbLine
   0
 LWPOLYLINE
   5
-123
+125
 330
 17
 100
@@ -10121,7 +10337,7 @@ AcDbPolyline
   0
 TEXT
   5
-124
+126
 330
 17
 100
@@ -10142,6 +10358,8 @@ AcDbText
 GEN-1 · 125 kW
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10157,7 +10375,7 @@ AcDbText
   0
 TEXT
   5
-125
+127
 330
 17
 100
@@ -10178,6 +10396,8 @@ AcDbText
 ATS-E and ATS-L
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10193,7 +10413,7 @@ AcDbText
   0
 TEXT
   5
-126
+128
 330
 17
 100
@@ -10214,6 +10434,8 @@ AcDbText
 ATS-FA separate, Art. 760
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10229,7 +10451,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-127
+129
 330
 17
 100
@@ -10263,7 +10485,7 @@ AcDbPolyline
   0
 TEXT
   5
-128
+12A
 330
 17
 100
@@ -10284,6 +10506,8 @@ AcDbText
 Lobby, amenity,
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10299,7 +10523,7 @@ AcDbText
   0
 TEXT
   5
-129
+12B
 330
 17
 100
@@ -10320,6 +10544,8 @@ AcDbText
 fire pump room,
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10335,7 +10561,7 @@ AcDbText
   0
 TEXT
   5
-12A
+12C
 330
 17
 100
@@ -10356,6 +10582,8 @@ AcDbText
 bike, mail
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10371,7 +10599,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-12B
+12D
 330
 17
 100
@@ -10405,7 +10633,7 @@ AcDbPolyline
   0
 TEXT
   5
-12C
+12E
 330
 17
 100
@@ -10426,6 +10654,8 @@ AcDbText
 Parking, EVSE under EVEMS, tenant storage
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10441,7 +10671,7 @@ AcDbText
   0
 TEXT
   5
-12D
+12F
 330
 17
 100
@@ -10462,6 +10692,8 @@ AcDbText
 Central ASHP domestic hot water plant, 80 kW
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10477,7 +10709,7 @@ AcDbText
   0
 TEXT
   5
-12E
+130
 330
 17
 100
@@ -10498,6 +10730,8 @@ AcDbText
 Water service, booster skid, sump and ejector
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10513,7 +10747,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-12F
+131
 330
 17
 100
@@ -10547,7 +10781,7 @@ AcDbPolyline
   0
 TEXT
   5
-130
+132
 330
 17
 100
@@ -10568,6 +10802,8 @@ AcDbText
 Garage exhaust, CO-interlocked
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10583,7 +10819,7 @@ AcDbText
   0
 TEXT
   5
-131
+133
 330
 17
 100
@@ -10604,6 +10840,8 @@ AcDbText
 Cellar egress lighting on EP-1
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -10619,7 +10857,7 @@ AcDbText
   0
 TEXT
   5
-132
+134
 330
 17
 100
@@ -10640,80 +10878,14 @@ AcDbText
 Equipment set above the flood design elevation
   7
 ETXT
+ 41
+0.82
  72
 1
  11
 14.2375
  21
 3.0625
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-133
-330
-17
-100
-AcDbEntity
-  8
-E-ANNO-NOTE
-100
-AcDbText
- 10
-0.275
- 20
-1.5125000000000002
- 30
-0.0
- 40
-0.21250000000000002
-  1
-Route length is measured from the ground-floor meter bank to the unit panelboard, including the riser, the corridor run and terminations.
-  7
-ETXT
- 11
-0.275
- 21
-1.5125000000000002
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-134
-330
-17
-100
-AcDbEntity
-  8
-E-ANNO-NOTE
-100
-AcDbText
- 10
-0.275
- 20
-1.0375
- 30
-0.0
- 40
-0.21250000000000002
-  1
-Floor-to-floor height is 10 ft 6 in. above the ground level. The 100 A feeder conductor changes twice because voltage drop, not ampacity, governs the longer runs.
-  7
-ETXT
- 11
-0.275
- 21
-1.0375
  31
 0.0
 100
@@ -10735,6 +10907,78 @@ AcDbText
  10
 0.275
  20
+1.5125000000000002
+ 30
+0.0
+ 40
+0.21250000000000002
+  1
+Route length is measured from the ground-floor meter bank to the unit panelboard, including the riser, the corridor run and terminations.
+  7
+ETXT
+ 41
+0.82
+ 11
+0.275
+ 21
+1.5125000000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+E-ANNO-NOTE
+100
+AcDbText
+ 10
+0.275
+ 20
+1.0375
+ 30
+0.0
+ 40
+0.21250000000000002
+  1
+Floor-to-floor height is 10 ft 6 in. above the ground level. The 100 A feeder conductor changes twice because voltage drop, not ampacity, governs the longer runs.
+  7
+ETXT
+ 41
+0.82
+ 11
+0.275
+ 21
+1.0375
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+E-ANNO-NOTE
+100
+AcDbText
+ 10
+0.275
+ 20
 0.5625
  30
 0.0
@@ -10744,6 +10988,8 @@ AcDbText
 Fire pump feeder and the telecommunications riser are shown on the one-line diagram and are not repeated here.
   7
 ETXT
+ 41
+0.82
  11
 0.275
  21
@@ -10757,7 +11003,7 @@ AcDbText
   0
 LWPOLYLINE
   5
-136
+138
 330
 17
 100
@@ -10791,7 +11037,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-137
+139
 330
 17
 100
@@ -10825,7 +11071,7 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-138
+13A
 330
 17
 100
@@ -10859,7 +11105,7 @@ AcDbPolyline
   0
 TEXT
   5
-139
+13B
 330
 17
 100
@@ -10880,78 +11126,12 @@ AcDbText
 PROJECT
   7
 ETXT-B
+ 41
+0.82
  11
 25.525
  21
 21.962500000000002
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-13A
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB-TEXT
-100
-AcDbText
- 10
-25.525
- 20
-21.6125
- 30
-0.0
- 40
-0.17
-  1
-28-UNIT ALL-ELECTRIC
-  7
-ETXT-B
- 11
-25.525
- 21
-21.6125
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-13B
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB-TEXT
-100
-AcDbText
- 10
-25.525
- 20
-21.3125
- 30
-0.0
- 40
-0.17
-  1
-MULTIFAMILY HIGH RISE
-  7
-ETXT-B
- 11
-25.525
- 21
-21.3125
  31
 0.0
 100
@@ -10973,19 +11153,21 @@ AcDbText
  10
 25.525
  20
-21.0125
+21.6125
  30
 0.0
  40
-0.11
+0.17
   1
-NEW YORK CITY (HYPOTHETICAL CASE)
+28-UNIT ALL-ELECTRIC
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-21.0125
+21.6125
  31
 0.0
 100
@@ -11007,19 +11189,21 @@ AcDbText
  10
 25.525
  20
-20.462500000000002
+21.3125
  30
 0.0
  40
-0.12
+0.17
   1
-SOURCE
+MULTIFAMILY HIGH RISE
   7
 ETXT-B
+ 41
+0.82
  11
 25.525
  21
-20.462500000000002
+21.3125
  31
 0.0
 100
@@ -11041,19 +11225,21 @@ AcDbText
  10
 25.525
  20
-20.1625
+21.0125
  30
 0.0
  40
-0.1
+0.11
   1
-Fahrier K. Electrical service sizing and
+NEW YORK CITY (HYPOTHETICAL CASE)
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
-20.1625
+21.0125
  31
 0.0
 100
@@ -11075,19 +11261,21 @@ AcDbText
  10
 25.525
  20
-19.962500000000002
+20.462500000000002
  30
 0.0
  40
-0.1
+0.12
   1
-code driven distribution decisions in an
+SOURCE
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-19.962500000000002
+20.462500000000002
  31
 0.0
 100
@@ -11109,19 +11297,21 @@ AcDbText
  10
 25.525
  20
-19.7625
+20.1625
  30
 0.0
  40
 0.1
   1
-all electric multifamily high rise: a New
+Fahrier K. Electrical service sizing and
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
-19.7625
+20.1625
  31
 0.0
 100
@@ -11143,19 +11333,21 @@ AcDbText
  10
 25.525
  20
-19.5625
+19.962500000000002
  30
 0.0
  40
 0.1
   1
-York City case study. BSER&T manuscript.
+code driven distribution decisions in an
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
-19.5625
+19.962500000000002
  31
 0.0
 100
@@ -11177,19 +11369,21 @@ AcDbText
  10
 25.525
  20
-19.0625
+19.7625
  30
 0.0
  40
-0.12
+0.1
   1
-CODE BASIS
+all electric multifamily high rise: a New
   7
-ETXT-B
+ETXT
+ 41
+0.82
  11
 25.525
  21
-19.0625
+19.7625
  31
 0.0
 100
@@ -11211,19 +11405,21 @@ AcDbText
  10
 25.525
  20
-18.8125
+19.5625
  30
 0.0
  40
 0.1
   1
-2025 NYC Electrical Code (NFPA 70-2020)
+York City case study. BSER&T manuscript.
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
-18.8125
+19.5625
  31
 0.0
 100
@@ -11245,19 +11441,21 @@ AcDbText
  10
 25.525
  20
-18.6125
+19.0625
  30
 0.0
  40
-0.1
+0.12
   1
-2022 NYC Building Code
+CODE BASIS
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-18.6125
+19.0625
  31
 0.0
 100
@@ -11279,19 +11477,21 @@ AcDbText
  10
 25.525
  20
-18.1625
+18.8125
  30
 0.0
  40
-0.12
+0.1
   1
-STATUS
+2025 NYC Electrical Code (NFPA 70-2020)
   7
-ETXT-B
+ETXT
+ 41
+0.82
  11
 25.525
  21
-18.1625
+18.8125
  31
 0.0
 100
@@ -11313,19 +11513,21 @@ AcDbText
  10
 25.525
  20
-17.9125
+18.6125
  30
 0.0
  40
-0.11
+0.1
   1
-CONCEPTUAL - NOT FOR PERMIT OR
+2022 NYC Building Code
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
-17.9125
+18.6125
  31
 0.0
 100
@@ -11347,19 +11549,21 @@ AcDbText
  10
 25.525
  20
-17.712500000000002
+18.1625
  30
 0.0
  40
-0.1
+0.12
   1
-CONSTRUCTION. Ratings pending utility,
+STATUS
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-17.712500000000002
+18.1625
  31
 0.0
 100
@@ -11381,6 +11585,78 @@ AcDbText
  10
 25.525
  20
+17.9125
+ 30
+0.0
+ 40
+0.11
+  1
+CONCEPTUAL - NOT FOR PERMIT OR
+  7
+ETXT
+ 41
+0.82
+ 11
+25.525
+ 21
+17.9125
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB-TEXT
+100
+AcDbText
+ 10
+25.525
+ 20
+17.712500000000002
+ 30
+0.0
+ 40
+0.1
+  1
+CONSTRUCTION. Ratings pending utility,
+  7
+ETXT
+ 41
+0.82
+ 11
+25.525
+ 21
+17.712500000000002
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB-TEXT
+100
+AcDbText
+ 10
+25.525
+ 20
 17.5125
  30
 0.0
@@ -11390,6 +11666,8 @@ AcDbText
 manufacturer and authority confirmation.
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
@@ -11400,54 +11678,6 @@ ETXT
 AcDbText
  73
 2
-  0
-LINE
-  5
-149
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB
-100
-AcDbLine
- 10
-25.325
- 20
-20.712500000000002
- 30
-0.0
- 11
-30.325
- 21
-20.712500000000002
- 31
-0.0
-  0
-LINE
-  5
-14A
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB
-100
-AcDbLine
- 10
-25.325
- 20
-19.3125
- 30
-0.0
- 11
-30.325
- 21
-19.3125
- 31
-0.0
   0
 LINE
   5
@@ -11463,13 +11693,13 @@ AcDbLine
  10
 25.325
  20
-18.4125
+20.712500000000002
  30
 0.0
  11
 30.325
  21
-18.4125
+20.712500000000002
  31
 0.0
   0
@@ -11487,6 +11717,54 @@ AcDbLine
  10
 25.325
  20
+19.3125
+ 30
+0.0
+ 11
+30.325
+ 21
+19.3125
+ 31
+0.0
+  0
+LINE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB
+100
+AcDbLine
+ 10
+25.325
+ 20
+18.4125
+ 30
+0.0
+ 11
+30.325
+ 21
+18.4125
+ 31
+0.0
+  0
+LINE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB
+100
+AcDbLine
+ 10
+25.325
+ 20
 17.2625
  30
 0.0
@@ -11499,7 +11777,7 @@ AcDbLine
   0
 LINE
   5
-14D
+14F
 330
 17
 100
@@ -11523,7 +11801,7 @@ AcDbLine
   0
 LINE
   5
-14E
+150
 330
 17
 100
@@ -11547,7 +11825,7 @@ AcDbLine
   0
 TEXT
   5
-14F
+151
 330
 17
 100
@@ -11568,78 +11846,12 @@ AcDbText
 SHEET TITLE
   7
 ETXT-B
+ 41
+0.82
  11
 25.525
  21
 3.2125000000000004
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-150
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB-TEXT
-100
-AcDbText
- 10
-25.525
- 20
-2.812500000000001
- 30
-0.0
- 40
-0.2
-  1
-BUILDING
-  7
-ETXT-B
- 11
-25.525
- 21
-2.812500000000001
- 31
-0.0
-100
-AcDbText
- 73
-2
-  0
-TEXT
-  5
-151
-330
-17
-100
-AcDbEntity
-  8
-G-TTLB-TEXT
-100
-AcDbText
- 10
-25.525
- 20
-2.492500000000001
- 30
-0.0
- 40
-0.2
-  1
-ELECTRICAL RISER
-  7
-ETXT-B
- 11
-25.525
- 21
-2.492500000000001
  31
 0.0
 100
@@ -11661,19 +11873,21 @@ AcDbText
  10
 25.525
  20
-2.1725000000000008
+2.812500000000001
  30
 0.0
  40
-0.11
+0.2
   1
-Route length basis [Fig. 5]
+BUILDING
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-2.1725000000000008
+2.812500000000001
  31
 0.0
 100
@@ -11695,19 +11909,21 @@ AcDbText
  10
 25.525
  20
-1.3125000000000009
+2.492500000000001
  30
 0.0
  40
-0.11
+0.2
   1
-SCALE: NONE (DIAGRAM)
+ELECTRICAL RISER
   7
-ETXT
+ETXT-B
+ 41
+0.82
  11
 25.525
  21
-1.3125000000000009
+2.492500000000001
  31
 0.0
 100
@@ -11729,19 +11945,21 @@ AcDbText
  10
 25.525
  20
-0.8125000000000007
+2.1725000000000008
  30
 0.0
  40
 0.11
   1
-SHEET
+Route length basis [Fig. 5]
   7
-ETXT-B
+ETXT
+ 41
+0.82
  11
 25.525
  21
-0.8125000000000007
+2.1725000000000008
  31
 0.0
 100
@@ -11761,23 +11979,23 @@ G-TTLB-TEXT
 100
 AcDbText
  10
-27.874999999999996
+25.525
  20
-0.012500000000000622
+1.3125000000000009
  30
 0.0
  40
-0.55
+0.11
   1
-E-501
+SCALE: NONE (DIAGRAM)
   7
-ETXT-B
- 72
-1
+ETXT
+ 41
+0.82
  11
-27.874999999999996
+25.525
  21
-0.012500000000000622
+1.3125000000000009
  31
 0.0
 100
@@ -11799,6 +12017,80 @@ AcDbText
  10
 25.525
  20
+0.8125000000000007
+ 30
+0.0
+ 40
+0.11
+  1
+SHEET
+  7
+ETXT-B
+ 41
+0.82
+ 11
+25.525
+ 21
+0.8125000000000007
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB-TEXT
+100
+AcDbText
+ 10
+27.874999999999996
+ 20
+0.012500000000000622
+ 30
+0.0
+ 40
+0.55
+  1
+E-501
+  7
+ETXT-B
+ 41
+0.82
+ 72
+1
+ 11
+27.874999999999996
+ 21
+0.012500000000000622
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+G-TTLB-TEXT
+100
+AcDbText
+ 10
+25.525
+ 20
 -0.6874999999999993
  30
 0.0
@@ -11808,6 +12100,8 @@ AcDbText
 DRAWN: K. Fahrier   AutoCAD Electrical 2027
   7
 ETXT
+ 41
+0.82
  11
 25.525
  21
@@ -12909,7 +13203,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-159
+15B
   0
 DICTIONARYVAR
   5
@@ -12921,7 +13215,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.737230+00:00
+1.4.5 @ 2026-12-09T16:54:27.161909+00:00
   0
 VISUALSTYLE
   5
@@ -19475,7 +19769,7 @@ strokes_ogs.tif
   0
 DICTIONARYVAR
   5
-159
+15B
 330
 2D
 100
@@ -19483,7 +19777,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.742386+00:00
+1.4.5 @ 2026-12-09T16:54:27.165041+00:00
   0
 ENDSEC
   0

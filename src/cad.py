@@ -2,13 +2,13 @@
 
 Every sheet is described in the pixel coordinates of the matching manuscript
 figure (as rendered at 2400 px wide and read off the image), then mapped to
-model space.  Diagrams map to paper inches (scale 1:1 on an ANSI D sheet);
+model space.  Diagrams map to paper inches (scale 1:1 on an ARCH D sheet);
 plans map to real inches, so they measure true in AutoCAD.
 """
 import ezdxf
 from ezdxf.enums import TextEntityAlignment as TA
 
-SHEET_W, SHEET_H = 36.0, 24.0          # ANSI D, inches
+SHEET_W, SHEET_H = 36.0, 24.0          # ARCH D, inches
 TB_W = 5.0                              # title block strip on the right
 MARGIN = 0.5
 
@@ -33,7 +33,7 @@ LAYERS = {
     "A-AREA-IDEN":   (8, "CONTINUOUS", 18),
     "A-FLOR-STRS":   (8, "CONTINUOUS", 13),
     "A-ANNO-DIMS":   (8, "CONTINUOUS", 18),
-    "A-ROOM-ZONE":   (8, "HIDDEN", 25),
+    "A-ROOM-ZONE":   (8, "DASHED2", 25),
     "G-TTLB":        (7, "CONTINUOUS", 50),
     "G-TTLB-TEXT":   (7, "CONTINUOUS", 18),
 }
@@ -49,9 +49,11 @@ class Sheet:
         self.doc.header["$MEASUREMENT"] = 0
         self.doc.header["$LTSCALE"] = 0.5 * paper_scale
         self.doc.header["$PSLTSCALE"] = 1
-        self.doc.styles.add("ETXT", font="arial.ttf")
-        self.doc.styles.add("ETXT-B", font="arialbd.ttf")
+        self.doc.styles.add("ETXT", font="arial.ttf", dxfattribs={"width": 0.82})
+        self.doc.styles.add("ETXT-B", font="arialbd.ttf", dxfattribs={"width": 0.82})
+        known = {l.dxf.name.upper() for l in self.doc.linetypes}
         for name, (col, lt, lw) in LAYERS.items():
+            assert lt.upper() in known, f"linetype {lt} not defined"
             self.doc.layers.add(name, color=col, linetype=lt, lineweight=lw)
         self.msp = self.doc.modelspace()
         self.k = unit_per_px
@@ -96,7 +98,7 @@ class Sheet:
         amap = {"MC": TA.MIDDLE_CENTER, "ML": TA.MIDDLE_LEFT, "MR": TA.MIDDLE_RIGHT,
                 "BL": TA.BOTTOM_LEFT, "BC": TA.BOTTOM_CENTER}
         a = {"layer": layer, "height": h_px * self.k, "style": "ETXT-B" if bold else "ETXT",
-             "rotation": rot}
+             "rotation": rot, "width": 0.82}
         if color is not None:
             a["color"] = color
         t = self.msp.add_text(s, dxfattribs=a)
@@ -146,7 +148,7 @@ class Sheet:
 
         def T(txt, px, py, h, bold=False, align=TA.MIDDLE_LEFT):
             t = m.add_text(txt, dxfattribs={"layer": "G-TTLB-TEXT", "height": h * s,
-                                            "style": "ETXT-B" if bold else "ETXT"})
+                                            "style": "ETXT-B" if bold else "ETXT", "width": 0.82})
             t.set_placement(Q(px, py), align=align)
 
         R(0, 0, SHEET_W, SHEET_H, 25)

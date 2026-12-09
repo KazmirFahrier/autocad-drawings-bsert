@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{DD4D66A6-81BB-473B-BC8A-51A61D3DA9E1}
+{1F4E24C9-BA15-41F9-BCAD-47FDBC69A2D4}
   9
 $VERSIONGUID
   2
-{C3BDCD46-11DF-46E6-AE5D-5579B517CEAE}
+{9F9FB80B-A16C-46F3-AD26-5BF71ED282C1}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -2761,7 +2761,7 @@ A-ROOM-ZONE
  62
 8
   6
-HIDDEN
+DASHED2
 370
 25
 390
@@ -3575,7 +3575,7 @@ ETXT
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -3603,7 +3603,7 @@ ETXT-B
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -6936,6 +6936,8 @@ AcDbText
 STAIR A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6972,6 +6974,8 @@ AcDbText
 LOBBY
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7008,6 +7012,8 @@ AcDbText
 entrance · mail · package
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7044,6 +7050,8 @@ AcDbText
 MECHANICAL SHAFT
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7080,6 +7088,8 @@ AcDbText
 ELEV 1
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7116,6 +7126,8 @@ AcDbText
 ELEV 2
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7152,6 +7164,8 @@ AcDbText
 ELEV. LOBBY
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7188,6 +7202,8 @@ AcDbText
 CIRCULATION
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7224,6 +7240,8 @@ AcDbText
 FIRE COMMAND
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7260,6 +7278,8 @@ AcDbText
 CENTER
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7296,6 +7316,8 @@ AcDbText
 BC 403.4.6
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7332,6 +7354,8 @@ AcDbText
 AMENITY
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7368,6 +7392,8 @@ AcDbText
 REFUSE
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7404,6 +7430,8 @@ AcDbText
 ROOM
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7440,6 +7468,8 @@ AcDbText
 STAIR B
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7544,6 +7574,8 @@ AcDbText
 MAIN ELECTRICAL ROOM
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7580,6 +7612,8 @@ AcDbText
 UTILITY METER ROOM
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7650,6 +7684,8 @@ AcDbText
 MSB-1 · 1600 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7686,6 +7722,8 @@ AcDbText
 120/208 V 3Ø 4W
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7756,6 +7794,8 @@ AcDbText
 HP-1 · 600 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7792,6 +7832,8 @@ AcDbText
 house distribution
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7888,6 +7930,8 @@ AcDbText
 ATS-O
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7924,6 +7968,8 @@ AcDbText
 200 A, Art. 702
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8020,6 +8066,8 @@ AcDbText
 SPD
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8056,6 +8104,8 @@ AcDbText
 Type 2
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8126,6 +8176,8 @@ AcDbText
 METER BANK
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8162,6 +8214,8 @@ AcDbText
 28 unit + house meters
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8302,6 +8356,8 @@ AcDbText
 UTILITY SERVICE
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8338,6 +8394,8 @@ AcDbText
 five sets of 4 × 500 kcmil Cu in 3 in. conduit
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8442,6 +8500,8 @@ AcDbText
 dwelling feeder riser to levels 2-8
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8512,6 +8572,8 @@ AcDbText
 ELEC. /
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8548,6 +8610,8 @@ AcDbText
 TELECOM
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8584,6 +8648,8 @@ AcDbText
 RISER
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8654,6 +8720,8 @@ AcDbText
 TRANSFER DEVICE
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8690,6 +8758,8 @@ AcDbText
 ROOM · 2 h barriers
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8760,6 +8830,8 @@ AcDbText
 ATS-E · 40 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8796,6 +8868,8 @@ AcDbText
 Article 700
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8866,6 +8940,8 @@ AcDbText
 ATS-L · 100 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8902,6 +8978,8 @@ AcDbText
 Article 701
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8972,6 +9050,8 @@ AcDbText
 ATS-FA + FDS
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9008,6 +9088,8 @@ AcDbText
 primary line side
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9078,6 +9160,8 @@ AcDbText
 GENERATOR ROOM
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9148,6 +9232,8 @@ AcDbText
 GEN-1 · 125 kW
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9184,6 +9270,8 @@ AcDbText
 156 kVA, 208/120 V 3Ø
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9246,6 +9334,8 @@ AcDbText
 day tank, louvers, exhaust
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9282,6 +9372,8 @@ AcDbText
 at grade, above flood elevation
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9352,6 +9444,8 @@ AcDbText
 FIRE PUMP
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9388,6 +9482,8 @@ AcDbText
 ROOM
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9458,6 +9554,8 @@ AcDbText
 FP-1 · 30 hp
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9494,6 +9592,8 @@ AcDbText
 controller only
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9530,6 +9630,8 @@ AcDbText
 single source,
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9566,6 +9668,8 @@ AcDbText
 no transfer switch
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9680,6 +9784,8 @@ AcDbText
 separate fire pump service
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9752,6 +9858,8 @@ FIRE ALARM PRIMARY SOURCE · LINE SIDE OF SERVICE DISCONNECTS
 90.0
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9854,6 +9962,8 @@ AcDbText
 Normal power · service, metering, house distribution
   7
 ETXT
+ 41
+0.82
  11
 121.51898734177215
  21
@@ -9920,6 +10030,8 @@ AcDbText
 Emergency, Article 700, and the generator
   7
 ETXT
+ 41
+0.82
  11
 816.4556962025316
  21
@@ -9986,6 +10098,8 @@ AcDbText
 Fire pump, Article 695, and legally required standby, Article 701
   7
 ETXT
+ 41
+0.82
  11
 121.51898734177215
  21
@@ -10046,6 +10160,8 @@ AcDbText
 Grounding electrode conductor and ring
   7
 ETXT
+ 41
+0.82
  11
 816.4556962025316
  21
@@ -10080,6 +10196,8 @@ AcDbText
 NYC BC 2702.1.7.1: automatic transfer devices serving emergency and required standby systems may not share a room with the
   7
 ETXT
+ 41
+0.82
  11
 75.94936708860759
  21
@@ -10114,6 +10232,8 @@ AcDbText
 main service equipment or the emergency power equipment, and the optional standby transfer device may not share their room.
   7
 ETXT
+ 41
+0.82
  11
 75.94936708860759
  21
@@ -10148,6 +10268,8 @@ AcDbText
 ATS-E, ATS-L and ATS-FA therefore occupy a dedicated room with 2 hour fire barriers (2702.1.7.2); the fire alarm primary source is line side.
   7
 ETXT
+ 41
+0.82
  11
 75.94936708860759
  21
@@ -10182,6 +10304,8 @@ AcDbText
 ATS-O is placed in the main electrical room. Parking, storage and the heat pump plant are on the cellar level below.
   7
 ETXT
+ 41
+0.82
  11
 75.94936708860759
  21
@@ -10318,6 +10442,8 @@ AcDbText
 PROJECT
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10352,6 +10478,8 @@ AcDbText
 28-UNIT ALL-ELECTRIC
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10386,6 +10514,8 @@ AcDbText
 MULTIFAMILY HIGH RISE
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10420,6 +10550,8 @@ AcDbText
 NEW YORK CITY (HYPOTHETICAL CASE)
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10454,6 +10586,8 @@ AcDbText
 SOURCE
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10488,6 +10622,8 @@ AcDbText
 Fahrier K. Electrical service sizing and
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10522,6 +10658,8 @@ AcDbText
 code driven distribution decisions in an
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10556,6 +10694,8 @@ AcDbText
 all electric multifamily high rise: a New
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10590,6 +10730,8 @@ AcDbText
 York City case study. BSER&T manuscript.
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10624,6 +10766,8 @@ AcDbText
 CODE BASIS
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10658,6 +10802,8 @@ AcDbText
 2025 NYC Electrical Code (NFPA 70-2020)
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10692,6 +10838,8 @@ AcDbText
 2022 NYC Building Code
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10726,6 +10874,8 @@ AcDbText
 STATUS
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10760,6 +10910,8 @@ AcDbText
 CONCEPTUAL - NOT FOR PERMIT OR
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10794,6 +10946,8 @@ AcDbText
 CONSTRUCTION. Ratings pending utility,
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -10828,6 +10982,8 @@ AcDbText
 manufacturer and authority confirmation.
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11006,6 +11162,8 @@ AcDbText
 SHEET TITLE
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11040,6 +11198,8 @@ AcDbText
 GROUND STOREY
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11074,6 +11234,8 @@ AcDbText
 SERVICE LEVEL PLAN
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11108,6 +11270,8 @@ AcDbText
 Conceptual; positions diagrammatic [Fig. 2]
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11142,6 +11306,8 @@ AcDbText
 SCALE: 1/4" = 1'-0"
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11176,6 +11342,8 @@ AcDbText
 SHEET
   7
 ETXT-B
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -11210,6 +11378,8 @@ AcDbText
 E-100
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -11246,6 +11416,8 @@ AcDbText
 DRAWN: K. Fahrier   AutoCAD Electrical 2027
   7
 ETXT
+ 41
+0.82
  11
 1465.3341772151898
  21
@@ -12359,7 +12531,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.691814+00:00
+1.4.5 @ 2026-12-09T16:54:27.133760+00:00
   0
 VISUALSTYLE
   5
@@ -18921,7 +19093,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.696683+00:00
+1.4.5 @ 2026-12-09T16:54:27.136901+00:00
   0
 ENDSEC
   0

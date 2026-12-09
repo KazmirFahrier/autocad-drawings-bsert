@@ -1,4 +1,4 @@
 (setq n (getvar "DWGNAME"))
 (setq b (strcat (getvar "DWGPREFIX") "..\\pdf\\" (substr n 1 (- (strlen n) 4))))
 _.ZOOM _E
-(command "_.-PLOT" "_Y" "Model" "DWG To PDF.pc3" "ANSI full bleed D (36.00 x 24.00 Inches)" "_I" "_L" "_N" "_E" "_F" "_C" "_Y" "monochrome.ctb" "_Y" "_A" (strcat b ".pdf") "_N" "_Y")
+(command "_.-PLOT" "_Y" "Model" "DWG To PDF.pc3" "ARCH full bleed D (36.00 x 24.00 Inches)" "_I" "_L" "_N" "_E" "_F" "_C" "_Y" "acad.ctb" "_Y" "_A" (strcat b ".pdf") "_N" "_Y")

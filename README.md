@@ -18,12 +18,23 @@ drawing set. The manuscript package itself is not modified.
 Figures 3 and 7 are charts, not drawings, so they are not drafted.
 
 ## Pipeline
-1. `src/sheets.py` writes `dxf/*.dxf` (AutoCAD 2018 DXF, inches, ANSI D 36x24 border and title block,
+1. `src/sheets.py` writes `dxf/*.dxf` (AutoCAD 2018 DXF, inches, ARCH D 36x24 border and title block,
    NCS-style layers such as `E-POWR-NORM`, `E-POWR-EMER`, `E-POWR-LRSB`, `E-POWR-OPSB`, `A-WALL`).
    Plans are drawn at true size in inches; diagrams at 1:1 paper size.
 2. `src/preview.py` renders `preview/*.png` for checking without AutoCAD.
 3. In the Windows VM, `acad\build_set.bat` uses AutoCAD's headless `accoreconsole.exe` to save
-   each sheet as `dwg\*.dwg` (`acad\to_dwg.scr`) and plot `pdf\*.pdf` with DWG To PDF (`acad\to_pdf.scr`).
+   each sheet as DWG (`acad\to_dwg.scr`) and plot a colour PDF with DWG To PDF on ARCH D
+   (`acad\to_pdf.scr`). Each run goes to a fresh `runs\<timestamp>\` folder, because accoreconsole
+   stalls at an overwrite prompt. It must run as the logged-in user, not SYSTEM:
+   `acad\start_build.bat` registers a scheduled task (`acad\run_build_task.ps1`) that does that.
+4. `acad\open_task.bat` copies the last run to `Documents\BSERT Drawings` and opens every sheet in the
+   running AutoCAD Electrical through COM (`acad\open_in_acad.ps1`).
+
+From the Mac, files go in and out with UTM's guest agent:
+`utmctl file push "Windows 11 AutoCAD" 'C:\Users\Public\BSERT\...' < file`, `utmctl file pull ...`,
+and `utmctl exec "Windows 11 AutoCAD" --cmd 'C:\...\x.bat'`.
+
+Built outputs from AutoCAD 2027 are kept in `dwg/` and `pdf/`.
 
 ```
 python3 -m venv venv && venv/bin/pip install ezdxf matplotlib

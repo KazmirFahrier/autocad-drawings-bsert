@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{EA0F6D8C-28A8-4532-A081-C9FDBF9566BC}
+{B97E3AC0-A4EC-4B45-B861-D8621D4A12E0}
   9
 $VERSIONGUID
   2
-{ED551E42-74D7-42DE-B491-DF40BCCDC34C}
+{4678B026-98F6-47E3-9D16-61EEB045F6A9}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -2761,7 +2761,7 @@ A-ROOM-ZONE
  62
 8
   6
-HIDDEN
+DASHED2
 370
 25
 390
@@ -3575,7 +3575,7 @@ ETXT
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -3603,7 +3603,7 @@ ETXT-B
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -6840,6 +6840,8 @@ AcDbText
 STAIR A
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6876,6 +6878,8 @@ AcDbText
 STAIR B
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6912,6 +6916,8 @@ AcDbText
 MECHANICAL SHAFT
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6948,6 +6954,8 @@ AcDbText
 ELEV 1
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -6984,6 +6992,8 @@ AcDbText
 ELEV 2
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7020,6 +7030,8 @@ AcDbText
 ELEVATOR LOBBY
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7056,6 +7068,8 @@ AcDbText
 REFUSE
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7092,6 +7106,8 @@ AcDbText
 CHUTE
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7128,6 +7144,8 @@ AcDbText
 MECH /
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7164,6 +7182,8 @@ AcDbText
 JANITOR
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7200,6 +7220,8 @@ AcDbText
 ELEC. /
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7236,6 +7258,8 @@ AcDbText
 TELECOM
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7272,6 +7296,8 @@ AcDbText
 RISER
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7308,6 +7334,8 @@ AcDbText
 UNIT 01
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7344,6 +7372,8 @@ AcDbText
 1 BR · 732 ft²
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7478,6 +7508,8 @@ AcDbText
 LP-01
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7514,6 +7546,8 @@ AcDbText
 UNIT 03
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7550,6 +7584,8 @@ AcDbText
 2 BR · 996 ft²
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7684,6 +7720,8 @@ AcDbText
 LP-03
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7720,6 +7758,8 @@ AcDbText
 UNIT 02
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7756,6 +7796,8 @@ AcDbText
 1 BR · 732 ft²
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -7890,6 +7932,8 @@ AcDbText
 LP-02
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7926,6 +7970,8 @@ AcDbText
 UNIT 04
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -7962,6 +8008,8 @@ AcDbText
 3 BR · 1,236 ft²
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -8096,6 +8144,8 @@ AcDbText
 LP-04
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8828,6 +8878,8 @@ AcDbText
 EXIT
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8964,6 +9016,8 @@ AcDbText
 EXIT
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9072,6 +9126,8 @@ AcDbText
 104'-0"
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9182,6 +9238,8 @@ AcDbText
 90.0
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9292,6 +9350,8 @@ AcDbText
 90.0
   7
 ETXT
+ 41
+0.82
  72
 1
  11
@@ -9426,6 +9486,8 @@ AcDbText
 Dwelling unit panelboard · 100 A, or 125 A at the 3 BR unit
   7
 ETXT
+ 41
+0.82
  11
 137.8018728437654
  21
@@ -9504,6 +9566,8 @@ AcDbText
 Corridor luminaire, normal branch
   7
 ETXT
+ 41
+0.82
  11
 137.8018728437654
  21
@@ -9588,6 +9652,8 @@ AcDbText
 Feeder riser and corridor-ceiling tap to each unit panel
   7
 ETXT
+ 41
+0.82
  11
 798.4228684080829
  21
@@ -9666,6 +9732,8 @@ AcDbText
 Luminaire or exit sign on the emergency branch (Art. 700)
   7
 ETXT
+ 41
+0.82
  11
 762.9374075899459
  21
@@ -9802,6 +9870,8 @@ AcDbText
 PROJECT
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -9836,6 +9906,8 @@ AcDbText
 28-UNIT ALL-ELECTRIC
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -9870,6 +9942,8 @@ AcDbText
 MULTIFAMILY HIGH RISE
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -9904,6 +9978,8 @@ AcDbText
 NEW YORK CITY (HYPOTHETICAL CASE)
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -9938,6 +10014,8 @@ AcDbText
 SOURCE
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -9972,6 +10050,8 @@ AcDbText
 Fahrier K. Electrical service sizing and
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10006,6 +10086,8 @@ AcDbText
 code driven distribution decisions in an
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10040,6 +10122,8 @@ AcDbText
 all electric multifamily high rise: a New
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10074,6 +10158,8 @@ AcDbText
 York City case study. BSER&T manuscript.
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10108,6 +10194,8 @@ AcDbText
 CODE BASIS
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10142,6 +10230,8 @@ AcDbText
 2025 NYC Electrical Code (NFPA 70-2020)
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10176,6 +10266,8 @@ AcDbText
 2022 NYC Building Code
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10210,6 +10302,8 @@ AcDbText
 STATUS
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10244,6 +10338,8 @@ AcDbText
 CONCEPTUAL - NOT FOR PERMIT OR
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10278,6 +10374,8 @@ AcDbText
 CONSTRUCTION. Ratings pending utility,
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10312,6 +10410,8 @@ AcDbText
 manufacturer and authority confirmation.
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10490,6 +10590,8 @@ AcDbText
 SHEET TITLE
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10524,6 +10626,8 @@ AcDbText
 TYPICAL RESIDENTIAL
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10558,6 +10662,8 @@ AcDbText
 FLOOR PLAN - LEVELS 2-8
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10592,6 +10698,8 @@ AcDbText
 Feeder origins and riser distances [Fig. 1]
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10626,6 +10734,8 @@ AcDbText
 SCALE: 1/4" = 1'-0"
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10660,6 +10770,8 @@ AcDbText
 SHEET
   7
 ETXT-B
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -10694,6 +10806,8 @@ AcDbText
 E-101
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -10730,6 +10844,8 @@ AcDbText
 DRAWN: K. Fahrier   AutoCAD Electrical 2027
   7
 ETXT
+ 41
+0.82
  11
 1450.7177920157712
  21
@@ -11843,7 +11959,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.707103+00:00
+1.4.5 @ 2026-12-09T16:54:27.143502+00:00
   0
 VISUALSTYLE
   5
@@ -18405,7 +18521,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.711627+00:00
+1.4.5 @ 2026-12-09T16:54:27.146206+00:00
   0
 ENDSEC
   0

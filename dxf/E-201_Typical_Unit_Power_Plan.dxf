@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461384.4614236113
+2461384.4961458333
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{514491A3-4212-4991-ABDB-E593DA3129F4}
+{A57424B0-D289-49A8-81DB-5E77B90712BC}
   9
 $VERSIONGUID
   2
-{D96F7CFE-EAB9-44A6-81A3-E53469CCD794}
+{860E7A98-63ED-4B7B-9172-C3DA9A618871}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -2761,7 +2761,7 @@ A-ROOM-ZONE
  62
 8
   6
-HIDDEN
+DASHED2
 370
 25
 390
@@ -3575,7 +3575,7 @@ ETXT
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -3603,7 +3603,7 @@ ETXT-B
  40
 0.0
  41
-1.0
+0.82
  50
 0.0
  71
@@ -6070,6 +6070,8 @@ AcDbText
 DEN
   7
 ETXT-B
+ 41
+0.82
  11
 42.9042904290429
  21
@@ -6104,6 +6106,8 @@ AcDbText
 HALL
   7
 ETXT-B
+ 41
+0.82
  11
 212.87128712871288
  21
@@ -6138,6 +6142,8 @@ AcDbText
 KITCHEN
   7
 ETXT-B
+ 41
+0.82
  11
 339.93399339933995
  21
@@ -6172,6 +6178,8 @@ AcDbText
 BEDROOM 1
   7
 ETXT-B
+ 41
+0.82
  11
 407.5907590759076
  21
@@ -6206,6 +6214,8 @@ AcDbText
 LIVING / DINING
   7
 ETXT-B
+ 41
+0.82
  11
 42.9042904290429
  21
@@ -6240,6 +6250,8 @@ AcDbText
 BATH 1
   7
 ETXT-B
+ 41
+0.82
  11
 212.87128712871288
  21
@@ -6274,6 +6286,8 @@ AcDbText
 LAUNDRY / CLOSET
   7
 ETXT-B
+ 41
+0.82
  11
 286.13861386138615
  21
@@ -6308,6 +6322,8 @@ AcDbText
 BEDROOM 2
   7
 ETXT-B
+ 41
+0.82
  11
 407.5907590759076
  21
@@ -6342,6 +6358,8 @@ AcDbText
 BATH 2
   7
 ETXT-B
+ 41
+0.82
  11
 286.13861386138615
  21
@@ -6376,6 +6394,8 @@ AcDbText
 20'-0" × 17'-0"
   7
 ETXT
+ 41
+0.82
  11
 42.9042904290429
  21
@@ -6410,6 +6430,8 @@ AcDbText
 11' × 12'
   7
 ETXT
+ 41
+0.82
  11
 407.5907590759076
  21
@@ -6444,6 +6466,8 @@ AcDbText
 11' × 11'
   7
 ETXT
+ 41
+0.82
  11
 407.5907590759076
  21
@@ -6602,6 +6626,8 @@ AcDbText
 LP-03 · 100 A, 120/208 V 1Ø 3W, 24 circuits, 22 kAIC
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -6662,6 +6688,8 @@ AcDbText
 SA-1, SA-2
   7
 ETXT-B
+ 41
+0.82
  11
 306.27062706270624
  21
@@ -8672,6 +8700,8 @@ AcDbText
 SD
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8728,6 +8758,8 @@ AcDbText
 SD
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8784,6 +8816,8 @@ AcDbText
 SD
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8840,6 +8874,8 @@ AcDbText
 CO
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8876,6 +8912,8 @@ AcDbText
 GFCI (typ.)
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8912,6 +8950,8 @@ AcDbText
 GFCI
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8948,6 +8988,8 @@ AcDbText
 GFCI
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -8984,6 +9026,8 @@ AcDbText
 GFCI
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9052,6 +9096,8 @@ AcDbText
 AHU 30 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9120,6 +9166,8 @@ AcDbText
 RANGE 40 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9156,6 +9204,8 @@ AcDbText
 208 V
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9224,6 +9274,8 @@ AcDbText
 DW 20 A / DISP 15 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9292,6 +9344,8 @@ AcDbText
 DRYER 30 A
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9328,6 +9382,8 @@ AcDbText
 208 V
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9388,6 +9444,8 @@ AcDbText
 1, 3
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -9468,6 +9526,8 @@ AcDbText
 Duplex receptacle
   7
 ETXT
+ 41
+0.82
  11
 52.805280528052805
  21
@@ -9570,6 +9630,8 @@ AcDbText
 Luminaire
   7
 ETXT
+ 41
+0.82
  11
 158.41584158415841
  21
@@ -9624,6 +9686,8 @@ AcDbText
 Smoke / CO alarm
   7
 ETXT
+ 41
+0.82
  11
 234.98349834983497
  21
@@ -9690,6 +9754,8 @@ AcDbText
 Dedicated equipment circuit
   7
 ETXT
+ 41
+0.82
  11
 351.48514851485146
  21
@@ -9748,6 +9814,8 @@ AcDbText
 Homerun to LP-03 with circuit number
   7
 ETXT
+ 41
+0.82
  11
 66.006600660066
  21
@@ -9782,6 +9850,8 @@ AcDbText
 CIRCUIT DESIGN NOTES
   7
 ETXT-B
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9816,6 +9886,8 @@ AcDbText
 1. Two 20 A small-appliance branch circuits serve the kitchen countertop receptacles, 210.11(C)(1) and 210.52(B).
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9850,6 +9922,8 @@ AcDbText
 2. Ducted central heat pump invokes NYC EC 210.52(J) exception; no separate A/C receptacle circuits in living, bedroom, dining rooms.
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9884,6 +9958,8 @@ AcDbText
 3. Countertop receptacles placed so no point along the wall line is more than 24 in. from a receptacle, 210.52(C).
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9918,6 +9994,8 @@ AcDbText
 4. GFCI protection at kitchens, bathrooms, laundry areas and within 6 ft of a sink, 210.8(A).
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9952,6 +10030,8 @@ AcDbText
 5. Bathroom receptacles on a dedicated 20 A circuit, 210.11(C)(3).
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -9986,6 +10066,8 @@ AcDbText
 6. AFCI per 210.12(A), less the NYC exception for kitchen and laundry-equipment outlets in multifamily
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -10020,6 +10102,8 @@ AcDbText
     dwellings over three stories (NYC EC 210.12(A) Exception No. 2), which this eight-story building meets.
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -10054,6 +10138,8 @@ AcDbText
 7. Generic 20 A branch screen at 16 A: homeruns No. 12 Cu to 38 ft, No. 10 Cu to 61 ft, No. 8 Cu beyond,
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -10088,6 +10174,8 @@ AcDbText
     holding the 2% branch allocation of the NYC mandatory 5% service-to-outlet limit. EGC upsized with the circuit, 250.122(B).
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -10122,6 +10210,8 @@ AcDbText
 8. Smoke and CO alarms interconnected on an unswitched circuit, coordinated with the adopted fire code.
   7
 ETXT
+ 41
+0.82
  11
 33.003300330033
  21
@@ -10258,6 +10348,8 @@ AcDbText
 PROJECT
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10292,6 +10384,8 @@ AcDbText
 28-UNIT ALL-ELECTRIC
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10326,6 +10420,8 @@ AcDbText
 MULTIFAMILY HIGH RISE
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10360,6 +10456,8 @@ AcDbText
 NEW YORK CITY (HYPOTHETICAL CASE)
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10394,6 +10492,8 @@ AcDbText
 SOURCE
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10428,6 +10528,8 @@ AcDbText
 Fahrier K. Electrical service sizing and
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10462,6 +10564,8 @@ AcDbText
 code driven distribution decisions in an
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10496,6 +10600,8 @@ AcDbText
 all electric multifamily high rise: a New
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10530,6 +10636,8 @@ AcDbText
 York City case study. BSER&T manuscript.
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10564,6 +10672,8 @@ AcDbText
 CODE BASIS
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10598,6 +10708,8 @@ AcDbText
 2025 NYC Electrical Code (NFPA 70-2020)
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10632,6 +10744,8 @@ AcDbText
 2022 NYC Building Code
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10666,6 +10780,8 @@ AcDbText
 STATUS
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10700,6 +10816,8 @@ AcDbText
 CONCEPTUAL - NOT FOR PERMIT OR
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10734,6 +10852,8 @@ AcDbText
 CONSTRUCTION. Ratings pending utility,
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10768,6 +10888,8 @@ AcDbText
 manufacturer and authority confirmation.
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10946,6 +11068,8 @@ AcDbText
 SHEET TITLE
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -10980,6 +11104,8 @@ AcDbText
 TYPICAL TWO BEDROOM
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -11014,6 +11140,8 @@ AcDbText
 UNIT POWER PLAN
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -11048,6 +11176,8 @@ AcDbText
 Branch circuit concept, LP-03 [Fig. 6]
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -11082,6 +11212,8 @@ AcDbText
 SCALE: 3/8" = 1'-0"
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -11116,6 +11248,8 @@ AcDbText
 SHEET
   7
 ETXT-B
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -11150,6 +11284,8 @@ AcDbText
 E-201
   7
 ETXT-B
+ 41
+0.82
  72
 1
  11
@@ -11186,6 +11322,8 @@ AcDbText
 DRAWN: K. Fahrier   AutoCAD Electrical 2027
   7
 ETXT
+ 41
+0.82
  11
 776.9082508250824
  21
@@ -12299,7 +12437,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.722120+00:00
+1.4.5 @ 2026-12-09T16:54:27.152471+00:00
   0
 VISUALSTYLE
   5
@@ -18861,7 +18999,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:04:27.726719+00:00
+1.4.5 @ 2026-12-09T16:54:27.155386+00:00
   0
 ENDSEC
   0
