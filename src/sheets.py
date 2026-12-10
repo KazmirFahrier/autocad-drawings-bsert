@@ -1,7 +1,7 @@
 """Build the drawing set from the manuscript figures.
 
 Sheet list (manuscript figure in brackets):
-  E-001  Cover, drawing index, legend and key results      [Tables 1, 2, 4]
+  E-001  Cover, drawing index, legend and key results      [Tables 1-4]
   E-100  Ground storey service level plan                  [Figure 2]
   E-101  Typical residential floor plan, levels 2-8        [Figure 1]
   E-201  Typical two bedroom unit power plan               [Figure 6]
@@ -74,8 +74,10 @@ def e601():
         s.text(t1, (a + b) / 2, 1028, 26, TXT, bold=True)
         s.text(t2, (a + b) / 2, 1080, 22, TXT)
         s.text(t3, (a + b) / 2, 1125, 22, TXT)
-    s.line(210, 1163, 210, 1245, N, MED)
-    s.line(488, 1163, 488, 1245, N, MED)
+    s.line(210, 1163, 210, 1245, N, MED)                                    # meter bank to the dwelling feeders
+    # HP-1 to its house loads table, run midway between the feeder boxes and the tables and dropped between
+    # the EVSE-1 and ATS-O columns (Figure 4 draws this drop into the dwelling feeder schedule instead)
+    s.pline([(488, 1163), (488, 1204), (1080, 1204), (1080, 1245)], N, lw=MED)
     # dwelling feeder riser schedule
     s.box(70, 1245, 977, 1595, TAB, MED)
     s.text("DWELLING FEEDER RISER · 28 feeders, 120/208 V 1Ø 3W", 100, 1300, 22, TXT, "ML", True)
@@ -517,7 +519,7 @@ def e201():
 # --------------------------------------------------------------------------
 def e001():
     s = Sheet("E-001", "COVER, DRAWING INDEX\nAND KEY RESULTS", "NONE", 0.0125, 1,
-              "Manuscript Tables 1, 2 and 4")
+              "Manuscript Tables 1–4")
     s.set_image_height(1840)
     s.text("ELECTRICAL SERVICE DESIGN - CONCEPTUAL DRAWING SET", 0, 30, 46, TXT, "ML", True)
     s.text("28-dwelling, eight-storey all-electric multifamily building, New York City (hypothetical case study)", 0, 95, 28, NOTE, "ML")
@@ -542,7 +544,7 @@ def e001():
         s.line(x, y + len(rows) * dy + 22, x + tot, y + len(rows) * dy + 22, TAB, MED)
 
     table(0, 230, "DRAWING INDEX", ["Sheet", "Title", "Manuscript"], [150, 680, 230],
-          [("E-001", "Cover, drawing index and key results", "Tables 1, 2, 4"),
+          [("E-001", "Cover, drawing index and key results", "Tables 1–4"),
            ("E-100", "Ground storey service level plan", "Figure 2"),
            ("E-101", "Typical residential floor plan, levels 2-8", "Figure 1"),
            ("E-201", "Typical two bedroom unit power plan", "Figure 6"),
