@@ -377,12 +377,14 @@ def e100():
     s.text("UTILITY METER ROOM", 1872, 266, 21, TXT, bold=True)
     s.box(1322, 287, 1645, 395, N, MED)
     s.text("MSB-1 · 1600 A", 1484, 320, 24, TXT, bold=True); s.text("120/208 V 3Ø 4W", 1484, 365, 19, TXT)
-    s.box(1322, 420, 1645, 518, N, MED)
-    s.text("HP-1 · 600 A", 1484, 450, 24, TXT, bold=True); s.text("house distribution", 1484, 495, 19, TXT)
-    s.line(1484, 395, 1484, 420, N, MED)
+    s.box(1441, 420, 1645, 518, N, MED)     # HP-1, narrowed from the left to clear the ATS-O feeder
+    s.text("HP-1 · 600 A", 1543, 450, 24, TXT, bold=True); s.text("house distribution", 1543, 495, 19, TXT)
+    s.line(1543, 395, 1543, 420, N, MED)
     s.box(1322, 541, 1475, 625, O, MED)
     s.text("ATS-O", 1399, 563, 22, TXT, bold=True); s.text("200 A, Art. 702", 1399, 603, 16, TXT)
-    s.line(1399, 518, 1399, 541, O, MED)
+    # ATS-O normal source: its own MSB-1 feeder, as on E-601 and E-602 (Figures 4 and 8);
+    # Figure 2 draws a connector from HP-1 instead
+    s.line(1399, 395, 1399, 541, N, MED)
     s.box(1493, 541, 1645, 625, N, MED)
     s.text("SPD", 1569, 563, 22, TXT, bold=True); s.text("Type 2", 1569, 603, 18, TXT)
     s.box(1712, 320, 2036, 585, N, MED)

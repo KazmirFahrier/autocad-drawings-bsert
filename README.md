@@ -17,6 +17,13 @@ drawing set. The manuscript package itself is not modified.
 
 Figures 3 and 7 are charts, not drawings, so they are not drafted.
 
+Some sheets depart from their figures on purpose, where a figure disagrees with another figure, the
+manuscript text or the supplement, or has a drafting fault. For example, the feeder route lengths on
+E-501 and E-601 follow the supplement's schedule, E-601 adds the separate fire pump service, the line
+below HP-1 on E-601 lands on the house loads table, and ATS-O on E-100 is fed from MSB-1, as on E-601
+and E-602, a choice the author has yet to confirm. `docs/AUDIT_LOG.md` records every departure and the
+reason for it.
+
 ## Pipeline
 1. `src/sheets.py` writes `dxf/*.dxf` (AutoCAD 2018 DXF, inches, ARCH D 36x24 border and title block,
    NCS-style layers such as `E-POWR-NORM`, `E-POWR-EMER`, `E-POWR-LRSB`, `E-POWR-OPSB`, `A-WALL`).
@@ -52,5 +59,6 @@ cd src && ../venv/bin/python sheets.py ../dxf && ../venv/bin/python preview.py .
   box or the border (EDGE). Loose line ends and tight text clearances are listed as advisory.
   It needs the Arial TrueType fonts (macOS or Windows).
 
-Every value is copied from the manuscript figures and tables; nothing is recalculated.
+Every value is copied from the manuscript's figures and tables or from its supplement; nothing is
+recalculated.
 See `docs/AUDIT_LOG.md`.
