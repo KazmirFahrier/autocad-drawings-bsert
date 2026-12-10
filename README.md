@@ -28,7 +28,9 @@ Figures 3 and 7 are charts, not drawings, so they are not drafted.
    stalls at an overwrite prompt. It must run as the logged-in user, not SYSTEM:
    `acad\start_build.bat` registers a scheduled task (`acad\run_build_task.ps1`) that does that.
 4. `acad\open_task.bat` copies the last run to `Documents\BSERT Drawings` and opens every sheet in the
-   running AutoCAD Electrical through COM (`acad\open_in_acad.ps1`).
+   running AutoCAD Electrical through COM (`acad\open_in_acad.ps1`). After a rebuild,
+   `acad\refresh_task.bat` first closes the BSERT sheets that are open and unmodified, then does the same.
+5. `acad\audit_all.bat` runs AutoCAD AUDIT (report only, no fixes) on every DWG of the last run.
 
 From the Mac, files go in and out with UTM's guest agent:
 `utmctl file push "Windows 11 AutoCAD" 'C:\Users\Public\BSERT\...' < file`, `utmctl file pull ...`,
@@ -40,6 +42,15 @@ Built outputs from AutoCAD 2027 are kept in `dwg/` and `pdf/`.
 python3 -m venv venv && venv/bin/pip install ezdxf matplotlib
 cd src && ../venv/bin/python sheets.py ../dxf && ../venv/bin/python preview.py ../dxf ../preview
 ```
+
+## Checks
+- `tools/check_values.py` reads the plotted PDFs (`pdftotext`) and checks the key values against the
+  manuscript tables and figures and the supplement's feeder schedule (`src/schedule.py`).
+- `tools/check_drafting.py [dxf_dir] [--json out.json] [--strict]` checks the drafting on the DXFs, in
+  paper inches: power lines that stop short of what they feed (GAP), conductors that run beside equipment
+  without a connector (PARALLEL), lines through text (CROSS), text on text (OVERLAP) and text outside its
+  box or the border (EDGE). Loose line ends and tight text clearances are listed as advisory.
+  It needs the Arial TrueType fonts (macOS or Windows).
 
 Every value is copied from the manuscript figures and tables; nothing is recalculated.
 See `docs/AUDIT_LOG.md`.

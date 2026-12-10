@@ -34,7 +34,7 @@ def e601():
              "Neutral counted as a current-carrying conductor (assumed), 310.15(E)(3)"],
             977, 100, 50, 24, NOTE)
     s.line(525, 175, 525, 380, N, THICK)
-    s.text("Available fault current assumed 65 kA, pending utility data", 112, 258, 24, NOTE, "ML")
+    s.text("Available fault current assumed 65 kA, pending utility data", 977, 250, 24, NOTE, "ML")
     s.pline([(525, 318), (1698, 318), (1698, 340)], "E-POWR-FA", lw=MED)
     s.box(1327, 340, 2068, 525, E, MED)
     s.text("FA LINE-SIDE FUSED DISCONNECT", 1698, 390, 24, TXT, bold=True)
@@ -61,6 +61,7 @@ def e601():
              "GEC 3/0 Cu, reduced to No. 4 Cu at the",
              "concrete-encased electrode, 250.66(B)"], 1307, 637, 49, 24, NOTE)
     s.line(172, 780, 1210, 780, N, 140)
+    s.line(525, 750, 525, 780, N, THICK)
     feeders = [(210, 80, 340, "METER BANK", "28 unit meters", "+ house meter"),
                (488, 358, 617, "HP-1 · 600 A", "house panel", "2 × 500 kcmil"),
                (745, 637, 855, "ELEV-1", "2 × 20 hp", "Art. 620 final"),
@@ -84,7 +85,7 @@ def e601():
         for c, v in zip(cols, row):
             s.text(v, c, 1351 + r * 44, 21, TAB, "ML", r == 0)
     s.line(110, 1373, 960, 1373, TAB)
-    s.text("EGC increased with the conductor, 250.122(B)", 123, 1572, 21, NOTE, "ML")
+    s.text("EGC increased with the conductor, 250.122(B)", 110, 1572, 21, NOTE, "ML")
     # house loads
     s.box(1018, 1245, 2110, 1605, TAB, MED)
     s.text("HOUSE LOADS ON HP-1 · 149.1 kVA, 414 A", 1565, 1300, 24, TXT, bold=True)
@@ -108,18 +109,18 @@ def e602():
     s.box(1017, 43, 1688, 160, E, THICK)
     s.text("GEN-1 · 125 kW / 156 kVA, 208/120 V 3Ø", 1352, 103, 30, TXT, bold=True)
     s.line(1352, 160, 1352, 412, E, THICK)
-    s.circle(1352, 236, 10, E)
+    s.dot(1352, 236, 5, E)
     s.pline([(1352, 236), (815, 236), (815, 345)], E, lw=MED)
-    s.text("Diesel standby, at grade, on-site fuel", 1440, 287, 23, NOTE)
+    s.text("Diesel standby, at grade, on-site fuel", 1385, 287, 23, NOTE, "ML")
     s.breaker(1352, 337, E)
     s.text("generator OCPD", 1385, 341, 23, NOTE, "ML")
-    s.line(1048, 412, 1690, 412, E, 130)
+    s.line(1100, 412, 1690, 412, E, 130)
     for x in (1133, 1369, 1586):
         s.line(x, 412, x, 547, E, MED)
-    s.pline([(1017, 470), (1640, 470)], "E-POWR-LINE", lw=MED)
+    s.pline([(1200, 470), (1638, 470)], "E-POWR-LINE", lw=MED)
     for x in (1200, 1437, 1638):
         s.line(x, 470, x, 547, "E-POWR-LINE", MED)
-    s.text("FROM MSB-1 · ATS-E / ATS-L / ATS-O", 1460, 453, 20, NOTE)
+    s.text("FROM MSB-1 · ATS-E / ATS-L / ATS-O", 1652, 470, 20, NOTE, "ML")
     s.box(42, 178, 480, 278, N, MED)
     s.text("UTILITY / SERVICE POINT", 261, 216, 25, TXT, bold=True)
     s.text("fire alarm source is line side", 261, 257, 21, TXT)
@@ -132,8 +133,8 @@ def e602():
     s.text("FA SECONDARY FUSED DISC.", 815, 385, 21, TXT, bold=True)
     s.text("ahead of generator OCPD", 815, 425, 19, TXT)
     s.line(815, 445, 815, 547, E, MED)
-    s.pline([(648, 540), (1520, 540), (1520, 745), (648, 745)], "A-ROOM-ZONE", closed=True)
-    s.text("TRANSFER DEVICE ROOM | 2 h barriers", 893, 510, 20, NOTE, bold=True)
+    s.pline([(648, 540), (1536, 540), (1536, 745), (648, 745)], "A-ROOM-ZONE", closed=True)
+    s.text("TRANSFER DEVICE ROOM | 2 h barriers", 636, 690, 20, NOTE, "MR", bold=True)
     ats = [(680, 948, E, ["ATS-FA · 30 A", "120 V 1Ø, 25 A load", "dedicated transfer", "NYC EC 760.41(B)"]),
            (1050, 1285, E, ["ATS-E · 40 A", "Article 700", "emergency"]),
            (1318, 1520, L, ["ATS-L · 100 A", "Article 701", "legally req."]),
@@ -143,14 +144,14 @@ def e602():
     for (a, b, lay, t), p in zip(ats, panels):
         cx = (a + b) / 2
         s.box(a, 547, b, 715, lay, THICK)
-        s.text(t[0], cx, 587, 26, TXT, bold=True)
+        s.text(t[0], cx, 579, 24, TXT, bold=True)
         for i, v in enumerate(t[1:]):
-            s.text(v, cx, 627 + i * 35, 21, TXT)
+            s.text(v, cx, 619 + i * 35, 21, TXT)
         s.line(cx, 715, cx, 883, lay, THICK)
         s.box(a, 883, b, 1017, lay, THICK)
-        s.text(p[0], cx, 922, 28, TXT, bold=True)
-        s.text(p[1], cx, 962, 21, TXT)
-        s.text(p[2], cx, 998, 21, TXT)
+        s.text(p[0], cx, 914, 28, TXT, bold=True)
+        s.text(p[1], cx, 954, 21, TXT)
+        s.text(p[2], cx, 990, 21, TXT)
     tables = [
         (42, 580, E, "ARTICLE 700 8.8 kW | FIRE ALARM 3.0 kW",
          [("Means of egress illumination", "4.5", "BC 1008.3"), ("Exit signs", "0.8", "BC 1013.6.3"),
@@ -171,10 +172,10 @@ def e602():
         s.box(a, 1068, b, 1420, lay, MED)
         s.text(head, a + 20, 1108, 19, TXT, "ML", True)
         for i, (name, kw, ref) in enumerate(items):
-            y = 1158 + i * 50
+            y = 1146 + i * 56
             s.text(name, a + 20, y, 21, TAB, "ML")
             s.text(kw, b - 22, y, 21, TAB, "MR")
-            s.text(ref, a + 20, y + 23, 16, NOTE, "ML")
+            s.text(ref, a + 20, y + 28, 16, NOTE, "ML")
     s.lines(["NYC BC 403.4.8.3.2 requires the Group R-2 standby package (fire command center power, smokeproof enclosure ventilation,",
              "one elevator per bank, stair pressurization) only in buildings greater than 125 ft in height. This building is 87 ft 6 in,",
              "so that package does not apply. The elevator appears on the standby system through the independent accessible means",
@@ -197,21 +198,26 @@ def e501():
               ("LEVEL 6", "+56'-0\"", 631), ("LEVEL 5", "+45'-6\"", 780), ("LEVEL 4", "+35'-0\"", 928),
               ("LEVEL 3", "+24'-6\"", 1077), ("LEVEL 2", "+14'-0\"", 1225), ("GROUND", "+0'-0\"", 1422),
               ("CELLAR", "-11'-0\"", 1578)]
+    brk = {631: [(830, 870)], 780: [(350, 390), (830, 870)], 928: [(350, 390)]}   # floor-line gaps at the riser labels
     for name, el, y in levels:
-        s.line(218, y, 1437, y, "A-FLOR-STRS", 35)
+        x0 = 218
+        for a, b in brk.get(y, []):
+            s.line(x0, y, a, y, "A-FLOR-STRS", 35)
+            x0 = b
+        s.line(x0, y, 1437, y, "A-FLOR-STRS", 35)
         s.text(name, 198, y - 28, 27, TXT, "MR", True)
         s.text(el, 198, y + 25, 22, NOTE, "MR")
     s.box(347, 78, 1308, 157, N, MED)
     s.text("Corridor ERV and make-up air units · elevator overhead", 828, 112, 23, TXT)
     s.line(615, 157, 615, 186, N, MED)
-    s.line(404, 305, 404, 1268, N, 140)
-    s.line(404, 1395, 404, 1422, N, 140)
+    s.line(404, 275, 404, 1268, N, 140)
+    s.line(404, 1395, 404, 1428, N, 140)
     s.text("DWELLING FEEDER RISER", 370, 830, 26, TXT, "MC", True, rot=90)
-    s.line(884, 162, 884, 1268, E, 140)
-    s.line(884, 1395, 884, 1422, E, 140)
+    s.line(884, 157, 884, 1268, E, 140)
+    s.line(884, 1395, 884, 1428, E, 140)
     s.text("LIFE SAFETY RISER", 850, 775, 26, TXT, "MC", True, rot=90)
     s.text("route", 1345, 232, 19, TXT, bold=True)
-    s.text("100 A governing", 1470, 200, 17, TXT, bold=True)
+    s.text("100 A governing", 1470, 202, 17, TXT, bold=True)
     s.text("feeder, 2 BR", 1470, 232, 17, TXT, bold=True)
     s.text("125 A", 1590, 232, 19, TXT, bold=True)
     ys = {8: 275, 7: 424, 6: 571, 5: 720, 4: 868, 3: 1017, 2: 1165}
@@ -228,12 +234,12 @@ def e501():
         s.text(rt, 1330, c, 21, TAB, "ML")
         s.text(f100, 1435, c, 21, TAB, "ML")
         s.text(f125, 1563, c, 21, TAB, "ML")
-    for y0, y1, lbl in ((300, 580, "No. 1 Cu"), (598, 878, "No. 2 Cu"), (895, 1198, "No. 3 Cu")):
+    for y0, y1, lbl, ly in ((262, 580, "No. 1 Cu", 409), (598, 878, "No. 2 Cu", 705), (895, 1198, "No. 3 Cu", 1002)):
         s.pline([(334, y0), (302, y0), (302, y1), (334, y1)], N)
-        s.text(lbl, 285, (y0 + y1) / 2, 22, TXT, "MC", True, rot=90)
+        s.text(lbl, 283, ly, 22, TXT, "MC", True, rot=90)
     s.box(234, 1268, 573, 1395, N, MED)
     s.lines(["MSB-1 · 1600 A", "meter bank", "HP-1 house panel"], 404, 1301, 33, 22, TXT, "MC")
-    s.line(577, 1331, 705, 1331, "E-POWR-LINE", MED)
+    s.line(573, 1331, 715, 1331, "E-POWR-LINE", MED)
     s.box(715, 1268, 1025, 1395, E, MED)
     s.lines(["GEN-1 · 125 kW", "ATS-E and ATS-L", "ATS-FA separate, Art. 760"], 870, 1301, 33, 21, TXT, "MC")
     s.box(1082, 1268, 1393, 1395, "A-AREA-IDEN", MED)
@@ -266,14 +272,16 @@ def e101():
     s.line(1010, 312, 1418, 312, IW); s.line(1010, 537, 1418, 537, IW)
     for a, b in ((1030, 1205), (1223, 1398)):                              # elevators
         s.box(a, 328, b, 520, IW)
-        s.line(a, 328, b, 520, "A-FLOR-STRS"); s.line(a, 520, b, 328, "A-FLOR-STRS")
+        for t0, t1 in ((0, 0.38), (0.62, 1)):                              # car X, broken clear of the label
+            s.line(a + t0 * (b - a), 328 + t0 * 192, a + t1 * (b - a), 328 + t1 * 192, "A-FLOR-STRS")
+            s.line(a + t0 * (b - a), 520 - t0 * 192, a + t1 * (b - a), 520 - t1 * 192, "A-FLOR-STRS")
     s.line(788, 738, 788, 1205, IW); s.line(990, 738, 990, 1205, IW)       # riser / refuse
     s.line(788, 900, 990, 900, IW)
     s.line(2025, 738, 2025, 1205, IW)                                      # stair B
     for i in range(11):
         s.line(207, 220 + i * 35.5, 375, 220 + i * 35.5, "A-FLOR-STRS")
         s.line(2053, 810 + i * 35.5, 2222, 810 + i * 35.5, "A-FLOR-STRS")
-    for t, x, y in (("STAIR A", 290, 205), ("STAIR B", 2137, 793), ("MECHANICAL SHAFT", 1214, 232),
+    for t, x, y in (("STAIR A", 290, 185), ("STAIR B", 2137, 774), ("MECHANICAL SHAFT", 1214, 232),
                     ("ELEV 1", 1117, 425), ("ELEV 2", 1310, 425), ("ELEVATOR LOBBY", 1214, 577),
                     ("REFUSE", 889, 995), ("CHUTE", 889, 1034), ("MECH /", 889, 1097), ("JANITOR", 889, 1136)):
         s.text(t, x, y, 24, "A-AREA-IDEN")
@@ -291,7 +299,8 @@ def e101():
     # feeder riser and corridor-ceiling taps
     s.line(822, 755, 822, 885, N, 80)
     s.circle(822, 755, 9, N); s.circle(822, 885, 9, N)
-    s.line(859, 738, 859, 641, N, 60)
+    s.pline([(831, 755), (859, 755), (859, 641)], N, lw=60)              # from the riser, tee into upper tap
+    s.dot(859, 714, 5, N)                                                  # junction with the lower tap
     s.pline([(729, 597), (729, 641), (1744, 641), (1744, 597)], "E-POWR-LINE")
     s.pline([(486, 758), (486, 714), (1379, 714), (1379, 758)], "E-POWR-LINE")
     for i, x in enumerate([333, 528, 723, 918, 1113, 1308, 1503, 1698, 1893, 2088]):
@@ -317,7 +326,7 @@ def e101():
     s.text("Dwelling unit panelboard · 100 A, or 125 A at the 3 BR unit", 233, 1418, 24, NOTE, "ML")
     s.circle(185, 1487, 22, "E-LITE"); s.line(170, 1487, 200, 1487, "E-LITE")
     s.text("Corridor luminaire, normal branch", 233, 1487, 24, NOTE, "ML")
-    s.line(1210, 1418, 1270, 1418, N, 80); s.line(1275, 1418, 1330, 1418, "E-POWR-LINE")
+    s.line(1210, 1418, 1240, 1418, N, 80); s.line(1240, 1418, 1330, 1418, "E-POWR-LINE")
     s.text("Feeder riser and corridor-ceiling tap to each unit panel", 1350, 1418, 24, NOTE, "ML")
     s.circle(1240, 1487, 22, "E-LITE-EMER"); s.line(1225, 1487, 1255, 1487, "E-LITE-EMER")
     s.text("Luminaire or exit sign on the emergency branch (Art. 700)", 1290, 1487, 24, NOTE, "ML")
@@ -339,7 +348,9 @@ def e100():
     s.line(917, 367, 1297, 367, IW); s.line(917, 575, 1297, 575, IW)
     for a, b in ((935, 1097), (1115, 1277)):
         s.box(a, 382, b, 562, IW)
-        s.line(a, 382, b, 562, "A-FLOR-STRS"); s.line(a, 562, b, 382, "A-FLOR-STRS")
+        for t0, t1 in ((0, 0.37), (0.63, 1)):   # X mark broken around the ELEV label
+            s.line(a + (b - a) * t0, 382 + 180 * t0, a + (b - a) * t1, 382 + 180 * t1, "A-FLOR-STRS")
+            s.line(a + (b - a) * t0, 562 - 180 * t0, a + (b - a) * t1, 562 - 180 * t1, "A-FLOR-STRS")
     for x in (425, 708, 897, 1182, 1597, 1862):
         s.line(x, 765, x, 1200, IW)
     s.line(708, 915, 897, 915, IW)
@@ -348,7 +359,7 @@ def e100():
         s.line(165, 282 + i * 33, 323, 282 + i * 33, "A-FLOR-STRS")
         s.line(1887, 832 + i * 33, 2047, 832 + i * 33, "A-FLOR-STRS")
     # rooms
-    for t, x, y, h, b in (("STAIR A", 245, 258, 26, False), ("LOBBY", 632, 258, 30, False),
+    for t, x, y, h, b in (("STAIR A", 245, 258, 26, False), ("LOBBY", 632, 262, 30, False),
                           ("entrance · mail · package", 632, 463, 24, False), ("MECHANICAL SHAFT", 1105, 292, 24, False),
                           ("ELEV 1", 1015, 472, 24, False), ("ELEV 2", 1195, 472, 24, False),
                           ("ELEV. LOBBY", 1105, 614, 24, False), ("CIRCULATION", 500, 708, 26, False),
@@ -360,45 +371,49 @@ def e100():
     # main electrical room and meter room
     s.box(1297, 215, 1675, 652, N, MED)
     s.box(1675, 215, 2072, 652, N, MED)
-    s.text("MAIN ELECTRICAL ROOM", 1485, 258, 21, TXT, bold=True)
-    s.text("UTILITY METER ROOM", 1872, 258, 21, TXT, bold=True)
+    s.text("MAIN ELECTRICAL ROOM", 1465, 266, 21, TXT, bold=True)
+    s.text("UTILITY METER ROOM", 1872, 266, 21, TXT, bold=True)
     s.box(1322, 287, 1645, 395, N, MED)
     s.text("MSB-1 · 1600 A", 1484, 320, 24, TXT, bold=True); s.text("120/208 V 3Ø 4W", 1484, 365, 19, TXT)
     s.box(1322, 420, 1645, 518, N, MED)
     s.text("HP-1 · 600 A", 1484, 450, 24, TXT, bold=True); s.text("house distribution", 1484, 495, 19, TXT)
     s.line(1484, 395, 1484, 420, N, MED)
     s.box(1322, 541, 1475, 625, O, MED)
-    s.text("ATS-O", 1399, 563, 22, TXT, bold=True); s.text("200 A, Art. 702", 1399, 607, 16, TXT)
+    s.text("ATS-O", 1399, 563, 22, TXT, bold=True); s.text("200 A, Art. 702", 1399, 603, 16, TXT)
     s.line(1399, 518, 1399, 541, O, MED)
     s.box(1493, 541, 1645, 625, N, MED)
-    s.text("SPD", 1569, 563, 22, TXT, bold=True); s.text("Type 2", 1569, 607, 18, TXT)
-    s.box(1712, 320, 2042, 585, N, MED)
+    s.text("SPD", 1569, 563, 22, TXT, bold=True); s.text("Type 2", 1569, 603, 18, TXT)
+    s.box(1712, 320, 2036, 585, N, MED)
     s.text("METER BANK", 1877, 432, 24, TXT, bold=True); s.text("28 unit + house meters", 1877, 477, 19, TXT)
     s.line(1645, 340, 1712, 340, N, MED)
+    s.msp.add_lwpolyline([s.P(1305, 238), s.P(1305, 341), s.P(1322, 341)],   # GEC, MSB-1 to the electrode ring
+                         dxfattribs={"layer": "E-GRND", "lineweight": MED, "ltscale": 0.5})
     # service entrance conductors
     for x in (1828, 1872, 1918):
         s.line(x, 108, x, 215, N, 140)
     s.text("UTILITY SERVICE", 1872, 35, 27, TXT, bold=True)
     s.text("five sets of 4 × 500 kcmil Cu in 3 in. conduit", 1872, 77, 22, NOTE)
-    s.pline([(1872, 215), (1872, 245), (1515, 245), (1515, 287)], N, lw=MED)
+    s.pline([(1872, 215), (1872, 245), (1625, 245), (1625, 287)], N, lw=MED)
     # dwelling feeder riser path
-    s.pline([(1872, 585), (1872, 674), (803, 674), (803, 778)], N, lw=MED)
+    s.pline([(1872, 585), (1872, 674), (803, 674), (803, 765)], N, lw=MED)
     s.text("dwelling feeder riser to levels 2-8", 1332, 702, 21, NOTE)
     s.box(708, 765, 897, 915, N, MED)
     s.lines(["ELEC. /", "TELECOM", "RISER"], 802, 810, 33, 22, TXT, "MC", True)
     # transfer device room, generator room, fire pump room
     s.box(897, 765, 1182, 1200, E, THICK)
     s.text("TRANSFER DEVICE", 1040, 807, 21, TXT, bold=True); s.text("ROOM · 2 h barriers", 1040, 846, 19, TXT)
-    for y0, y1, lay, t1, t2 in ((882, 980, E, "ATS-E · 40 A", "Article 700"), (995, 1093, L, "ATS-L · 100 A", "Article 701"),
-                                (1105, 1188, E, "ATS-FA + FDS", "primary line side")):
+    for y0, y1, lay, t1, t2, d1, d2 in ((882, 980, E, "ATS-E · 40 A", "Article 700", 30, 22),
+                                        (995, 1093, L, "ATS-L · 100 A", "Article 701", 30, 22),
+                                        (1105, 1188, E, "ATS-FA + FDS", "primary line side", 20, 34)):
         s.box(925, y0, 1163, y1, lay, MED)
-        s.text(t1, 1044, y0 + 30, 22, TXT, bold=True)
-        s.text(t2, 1044, y1 - 22, 18, TXT)
+        s.text(t1, 1044, y0 + d1, 22, TXT, bold=True)
+        s.text(t2, 1044, y1 - d2, 18, TXT)
     s.box(1182, 765, 1597, 1200, E, THICK)
     s.text("GENERATOR ROOM", 1390, 807, 24, TXT, bold=True)
     s.box(1210, 885, 1570, 1000, E, MED)
     s.text("GEN-1 · 125 kW", 1390, 922, 24, TXT, bold=True); s.text("156 kVA, 208/120 V 3Ø", 1390, 966, 19, TXT)
     s.line(1163, 940, 1210, 940, E, MED)
+    s.pline([(1225, 1000), (1225, 1128), (1163, 1128)], E, lw=MED)      # GEN-1 to ATS-FA, the FA secondary source
     s.lines(["day tank, louvers, exhaust", "at grade, above flood elevation"], 1390, 1062, 32, 19, NOTE, "MC")
     s.box(1597, 765, 1862, 1200, L, THICK)
     s.text("FIRE PUMP", 1730, 807, 24, TXT, bold=True); s.text("ROOM", 1730, 846, 21, TXT)
@@ -416,7 +431,8 @@ def e100():
     s.box(120, 1345, 172, 1385, N); s.text("Normal power · service, metering, house distribution", 192, 1365, 24, NOTE, "ML")
     s.box(1218, 1345, 1270, 1385, E); s.text("Emergency, Article 700, and the generator", 1290, 1365, 24, NOTE, "ML")
     s.box(120, 1408, 172, 1448, L); s.text("Fire pump, Article 695, and legally required standby, Article 701", 192, 1428, 24, NOTE, "ML")
-    s.line(1218, 1428, 1270, 1428, "E-GRND", MED); s.text("Grounding electrode conductor and ring", 1290, 1428, 24, NOTE, "ML")
+    s.msp.add_line(s.P(1218, 1428), s.P(1270, 1428), dxfattribs={"layer": "E-GRND", "lineweight": MED, "ltscale": 0.5})
+    s.text("Grounding electrode conductor and ring", 1290, 1428, 24, NOTE, "ML")
     s.lines(["NYC BC 2702.1.7.1: automatic transfer devices serving emergency and required standby systems may not share a room with the",
              "main service equipment or the emergency power equipment, and the optional standby transfer device may not share their room.",
              "ATS-E, ATS-L and ATS-FA therefore occupy a dedicated room with 2 hour fire barriers (2702.1.7.2); the fire alarm primary source is line side.",
@@ -438,7 +454,7 @@ def e201():
     s.line(837, 175, 837, 1022, IW)
     s.line(837, 505, 1207, 505, IW); s.line(837, 727, 1207, 727, IW)
     s.line(1207, 175, 1207, 1022, IW); s.line(1207, 617, 1612, 617, IW)
-    for t, x, y in (("DEN", 130, 228), ("HALL", 645, 228), ("KITCHEN", 1030, 228), ("BEDROOM 1", 1235, 228),
+    for t, x, y in (("DEN", 130, 224), ("HALL", 631, 224), ("KITCHEN", 1030, 224), ("BEDROOM 1", 1235, 224),
                     ("LIVING / DINING", 130, 448), ("BATH 1", 645, 448), ("LAUNDRY / CLOSET", 867, 558),
                     ("BEDROOM 2", 1235, 668), ("BATH 2", 867, 780)):
         s.text(t, x, y, 28, "A-AREA-IDEN", "ML", True)
@@ -460,14 +476,14 @@ def e201():
            (1059, 867), (1383, 455), (1383, 867)]
     for x, y in lum:
         s.luminaire(x, y, 24)
-    for t, x, y in (("SD", 682, 290), ("SD", 1522, 300), ("SD", 1522, 691), ("CO", 697, 706)):
+    for t, x, y in (("SD", 682, 278), ("SD", 1522, 300), ("SD", 1522, 691), ("CO", 697, 706)):
         s.circle(x, y, 28, "E-FIRE")
         s.text(t, x, y, 18, "E-FIRE", bold=True)
-    for t, x, y in (("GFCI (typ.)", 890, 326), ("GFCI", 664, 591), ("GFCI", 1158, 672), ("GFCI", 889, 922)):
+    for t, x, y in (("GFCI (typ.)", 900, 326), ("GFCI", 664, 591), ("GFCI", 1158, 672), ("GFCI", 889, 922)):
         s.text(t, x, y, 19, TXT, bold=True)
     for (a, b, c, d), lines in (((627, 315, 827, 380), ["AHU 30 A"]),
                                 ((860, 352, 1100, 425), ["RANGE 40 A", "208 V"]),
-                                ((860, 437, 1100, 502), ["DW 20 A / DISP 15 A"]),
+                                ((860, 437, 1100, 497), ["DW 20 A / DISP 15 A"]),
                                 ((860, 632, 1100, 705), ["DRYER 30 A", "208 V"])):
         s.box(a, b, c, d, "E-DEVC")
         if len(lines) == 1:
@@ -508,7 +524,7 @@ def e001():
     s.text("208Y/120 V, 3Ø 4W service · 1,600 A MSB-1 (optional method, NEC 220.84) · 125 kW GEN-1", 0, 140, 28, NOTE, "ML")
 
     def table(x, y, title, cols, widths, rows, h=20, dy=40):
-        s.text(title, x, y, 28, TXT, "ML", True)
+        s.text(title, x, y - 6, 28, TXT, "ML", True)
         y += 50
         tot = sum(widths)
         s.line(x, y - 25, x + tot, y - 25, TAB, MED)

@@ -94,6 +94,13 @@ class Sheet:
     def circle(self, cx, cy, r_px, layer):
         self.msp.add_circle(self.P(cx, cy), r_px * self.k, dxfattribs={"layer": layer})
 
+    def dot(self, cx, cy, r_px, layer):
+        """Filled junction dot: a closed two-arc polyline with width, as AutoCAD's DONUT draws it."""
+        r = r_px * self.k
+        x, y = self.P(cx, cy)
+        self.msp.add_lwpolyline([(x - r / 2, y, 1), (x + r / 2, y, 1)], format="xyb", close=True,
+                                dxfattribs={"layer": layer, "const_width": r})
+
     def text(self, s, x, y, h_px, layer="E-ANNO-TEXT", align="MC", bold=False, rot=0, color=None):
         amap = {"MC": TA.MIDDLE_CENTER, "ML": TA.MIDDLE_LEFT, "MR": TA.MIDDLE_RIGHT,
                 "BL": TA.BOTTOM_LEFT, "BC": TA.BOTTOM_CENTER}
