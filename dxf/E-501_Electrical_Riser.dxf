@@ -493,7 +493,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461384.4961458333
+2461385.4926041667
   9
 $TDUCREATE
  40
@@ -501,7 +501,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461384.4961458333
+2461385.4926041667
   9
 $TDUUPDATE
  40
@@ -933,11 +933,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{DD4AE501-74FC-45CF-B14E-12EA2E8D02CE}
+{C2D5A83E-E779-409D-A724-2B196C6C1EA2}
   9
 $VERSIONGUID
   2
-{1F8A4984-5427-4042-9EE9-CF56E762619C}
+{AEAB4A91-D558-4437-B098-879429A5AF7D}
   9
 $EXTNAMES
 290
@@ -1327,9 +1327,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1343,9 +1343,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -7543,7 +7543,7 @@ AcDbText
  40
 0.2625
   1
-150 ft
+150.0 ft
   7
 ETXT
  41
@@ -7923,7 +7923,7 @@ AcDbText
  40
 0.2625
   1
-140 ft
+139.5 ft
   7
 ETXT
  41
@@ -8303,7 +8303,7 @@ AcDbText
  40
 0.2625
   1
-129 ft
+129.0 ft
   7
 ETXT
  41
@@ -8683,7 +8683,7 @@ AcDbText
  40
 0.2625
   1
-118 ft
+118.5 ft
   7
 ETXT
  41
@@ -9063,7 +9063,7 @@ AcDbText
  40
 0.2625
   1
-108 ft
+108.0 ft
   7
 ETXT
  41
@@ -9443,7 +9443,7 @@ AcDbText
  40
 0.2625
   1
-98 ft
+97.5 ft
   7
 ETXT
  41
@@ -9823,7 +9823,7 @@ AcDbText
  40
 0.2625
   1
-87 ft
+87.0 ft
   7
 ETXT
  41
@@ -10985,7 +10985,7 @@ AcDbText
  40
 0.21250000000000002
   1
-Fire pump feeder and the telecommunications riser are shown on the one-line diagram and are not repeated here.
+The fire pump has its own separate service (Article 695), shown on E-601 and E-100. The telecommunications riser is outside this power drawing set.
   7
 ETXT
  41
@@ -13215,7 +13215,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:54:27.161909+00:00
+1.4.5 @ 2026-12-10T16:49:21.606284+00:00
   0
 VISUALSTYLE
   5
@@ -19777,7 +19777,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-09T16:54:27.165041+00:00
+1.4.5 @ 2026-12-10T16:49:21.609396+00:00
   0
 ENDSEC
   0

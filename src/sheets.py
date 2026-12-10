@@ -13,6 +13,7 @@ All values are copied from the manuscript; nothing is recalculated here.
 import sys
 from pathlib import Path
 from cad import Sheet
+import schedule
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "dxf")
 OUT.mkdir(parents=True, exist_ok=True)
@@ -39,6 +40,17 @@ def e601():
     s.text("FA LINE-SIDE FUSED DISCONNECT", 1698, 390, 24, TXT, bold=True)
     s.text("30 A, red, locked ON", 1698, 441, 22, TXT)
     s.text("to ATS-FA · NYC EC 760.41(A)(1)", 1698, 487, 22, TXT)
+    # separate fire pump service (Art. 695), supplied from the utility ahead of MSB-1
+    s.pline([(937, 50), (2125, 50), (2125, 830), (1720, 830), (1720, 860)], L, lw=MED)
+    s.text("SEPARATE FIRE PUMP SERVICE · Art. 695", 2152, 440, 21, TXT, "MC", True, rot=90)
+    s.box(1330, 860, 2110, 965, L, MED)
+    s.text("FIRE PUMP SERVICE DISCONNECT · Art. 695", 1720, 895, 24, TXT, bold=True)
+    s.text("separate service, not through MSB-1 · 41.4 kVA in NYC plan review screen", 1720, 938, 20, TXT)
+    s.line(1720, 965, 1720, 1025, L, MED)
+    s.box(1330, 1025, 2110, 1180, L, MED)
+    s.text("FP-1 · 30 hp FIRE PUMP CONTROLLER", 1720, 1060, 24, TXT, bold=True)
+    s.text("92 A FLC · No. 1 Cu, 60 ft · single source, no transfer switch", 1720, 1102, 20, TXT)
+    s.text("Conductor drop 0.89% at 115% FLC, 2.69% at 525 A LRC (695.7 screen only)", 1720, 1144, 19, NOTE)
     s.box(235, 380, 813, 525, N, MED)
     s.text("CT CABINET / SERVICE METERING", 524, 453, 26, TXT, bold=True)
     s.line(525, 525, 525, 588, N, THICK)
@@ -66,12 +78,8 @@ def e601():
     # dwelling feeder riser schedule
     s.box(70, 1245, 977, 1595, TAB, MED)
     s.text("DWELLING FEEDER RISER · 28 feeders, 120/208 V 1Ø 3W", 100, 1300, 22, TXT, "ML", True)
-    cols = [123, 267, 401, 597, 699, 895]
-    rows = [("Level", "Route ft", "100 A feeder", "EGC", "125 A feeder", "EGC"),
-            ("2–3", "87–98", "No. 3", "No. 8", "No. 1", "No. 6"),
-            ("4–5", "108–119", "No. 2", "No. 6", "No. 1", "No. 6"),
-            ("6", "129", "No. 1", "No. 4", "No. 1", "No. 6"),
-            ("7–8", "140–150", "No. 1", "No. 4", "1/0", "No. 4")]
+    cols = [110, 200, 400, 590, 690, 890]
+    rows = [("Level", "Route ft", "100 A feeder", "EGC", "125 A feeder", "EGC")] + schedule.groups()
     for r, row in enumerate(rows):
         for c, v in zip(cols, row):
             s.text(v, c, 1351 + r * 44, 21, TAB, "ML", r == 0)
@@ -206,9 +214,8 @@ def e501():
     s.text("100 A governing", 1470, 200, 17, TXT, bold=True)
     s.text("feeder, 2 BR", 1470, 232, 17, TXT, bold=True)
     s.text("125 A", 1590, 232, 19, TXT, bold=True)
-    data = [(275, "150 ft", "No. 1", "1/0"), (424, "140 ft", "No. 1", "1/0"), (571, "129 ft", "No. 1", "No. 1"),
-            (720, "118 ft", "No. 2", "No. 1"), (868, "108 ft", "No. 2", "No. 1"), (1017, "98 ft", "No. 3", "No. 1"),
-            (1165, "87 ft", "No. 3", "No. 1")]
+    ys = {8: 275, 7: 424, 6: 571, 5: 720, 4: 868, 3: 1017, 2: 1165}
+    data = [(ys[lv], schedule.route(lv), schedule.FEEDERS[lv][1], schedule.FEEDERS[lv][3]) for lv in range(8, 1, -1)]
     for c, rt, f100, f125 in data:
         s.line(404, c, 488, c, N, MED)
         s.box(488, c - 42, 800, c + 42, N, MED)
@@ -239,7 +246,7 @@ def e501():
              "Equipment set above the flood design elevation"], 1139, 1460, 33, 18, NOTE, "MC")
     s.lines(["Route length is measured from the ground-floor meter bank to the unit panelboard, including the riser, the corridor run and terminations.",
              "Floor-to-floor height is 10 ft 6 in. above the ground level. The 100 A feeder conductor changes twice because voltage drop, not ampacity, governs the longer runs.",
-             "Fire pump feeder and the telecommunications riser are shown on the one-line diagram and are not repeated here."],
+             "The fire pump has its own separate service (Article 695), shown on E-601 and E-100. The telecommunications riser is outside this power drawing set."],
             22, 1650, 38, 17, NOTE)
     return s.finish(OUT / "E-501_Electrical_Riser.dxf")
 
@@ -484,7 +491,7 @@ def e201():
              "5. Bathroom receptacles on a dedicated 20 A circuit, 210.11(C)(3).",
              "6. AFCI per 210.12(A), less the NYC exception for kitchen and laundry-equipment outlets in multifamily",
              "    dwellings over three stories (NYC EC 210.12(A) Exception No. 2), which this eight-story building meets.",
-             "7. Generic 20 A branch screen at 16 A: homeruns No. 12 Cu to 38 ft, No. 10 Cu to 61 ft, No. 8 Cu beyond,",
+             "7. Generic 20 A branch screen at 16 A: homeruns No. 12 Cu to 38.8 ft, No. 10 Cu to 61.6 ft, No. 8 Cu to 97.8 ft,",
              "    holding the 2% branch allocation of the NYC mandatory 5% service-to-outlet limit. EGC upsized with the circuit, 250.122(B).",
              "8. Smoke and CO alarms interconnected on an unswitched circuit, coordinated with the adopted fire code."],
             100, 1305, 50, 22, NOTE)
