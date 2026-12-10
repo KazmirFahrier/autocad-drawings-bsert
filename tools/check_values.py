@@ -25,8 +25,8 @@ EXPECT = {
         "22.3 kVA", "501.8", "1,393", "12.9%", "512.6", "1,423", "11.1%", "520.6", "1,445", "9.7%", "522.8", "1,451",
         "9.3%", "545.6", "1,515", "5.3%", "-0.5%", "13.2%", "1,720 A", "0.56%", "2.44%", "2.00%", "87.6 kW",
         "99.8 kVA", "125 kW", "65 kA"],
-    "E-601_Normal_One_Line": ["1600 A MAIN", "65 kAIC", "500 kcmil", "600 A", "149.1 kVA, 414 A", "80.0 kVA",
-        "18.0 kVA", "14.5 kVA", "8.0 kVA", "7.5 kVA", "4.0 kVA",
+    "E-601_Normal_One_Line": ["1600 A MAIN", "65 kAIC", "500 kcmil", "600 A", "66.1 kVA subtotal", "30.0 kVA planning allowance", "53.0 kVA",
+        "149.1 kVA across panels", "ATS-E", "to EP-1", "ATS-L", "to SP-1", "ATS-O", "to OP-1",
         "FIRE PUMP SERVICE DISCONNECT", "FP-1 · 30 hp", "92 A FLC", "41.4 kVA", "0.89%", "2.69%"]
         + [g[1] for g in schedule.groups()],
     "E-602_Emergency_Standby_One_Line": ["125 kW / 156 kVA", "ATS-FA · 30 A", "ATS-E · 40 A", "ATS-L · 100 A",
@@ -37,7 +37,8 @@ EXPECT = {
     "E-101_Typical_Floor_Plan": ["104'-0\"", "54'-0\"", "6'-0\"", "732 ft²", "996 ft²", "1,236 ft²",
         "LP-01", "LP-02", "LP-03", "LP-04"],
     "E-100_Service_Level_Plan": ["MSB-1 · 1600 A", "HP-1 · 600 A", "GEN-1 · 125 kW", "FP-1 · 30 hp",
-        "ATS-E · 40 A", "ATS-L · 100 A", "200 A, Art. 702", "2702.1.7.1"],
+        "ATS-E · 40 A", "ATS-L · 100 A", "Article 700 · N: MSB-1", "Article 701 · N: MSB-1",
+        "200 A, Art. 702", "2702.1.7.1"],
     "E-201_Typical_Unit_Power_Plan": ["100 A, 120/208 V 1Ø 3W, 24 circuits, 22 kAIC", "RANGE 40 A",
         "DRYER 30 A", "AHU 30 A", "38.8 ft", "61.6 ft", "97.8 ft", "210.52(J)"],
 }
@@ -106,9 +107,13 @@ near(8.8 + 3.0 + 22.0 + 53.8, 87.6, 0.01, "generator connected kW")
 near(8.8 + 3.0 + 22.0, 33.8, 0.01, "required kW")
 near(8.8 / 0.9 + 3.0 + 22.0 / 0.85 + 53.8 / 0.88, 99.8, 0.05, "generator kVA")
 near(3000 / 120, 25.0, 0.01, "FA current A")
-hp1 = 80 + 18 + 14.5 + 8 + 7.5 + 4 + 6 + 6 + 3 + 2.1
-near(hp1, 149.1, 0.01, "HP-1 load kVA")
-near(149.1 / r3, 414, 1, "HP-1 current A")
+assigned_hp1 = 50.0 + 8.0 + 6.0 + 2.1
+shared = 18.0 + 14.5 + 7.5 + 4.0 + 6.0 + 3.0
+near(assigned_hp1 + 30.0 + shared, 149.1, 0.01, "cross-panel normal allowances")
+near(149.1 + 50.3 + 24 + 3, 226.4, 0.01, "common service demand counted once")
+if "414 A" in one or "HOUSE LOADS ON HP-1 · 149.1" in one:
+    fails += 1
+    print("OFF combined allowance labeled as HP-1 demand")
 near(5 - 0.56 - 2.00, 2.44, 0.001, "feeder allocation % (5 - 0.56 - 2.00)")
 near(150 - 87, 63, 0, "route length spread ft")
 print("RESULT:", "all checks passed" if fails == 0 else f"{fails} problem(s)")

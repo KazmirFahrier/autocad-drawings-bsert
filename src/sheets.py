@@ -8,7 +8,7 @@ Sheet list (manuscript figure in brackets):
   E-501  Building electrical riser                         [Figure 5]
   E-601  Normal power one line diagram                     [Figure 4]
   E-602  Emergency and standby one line diagram            [Figure 8]
-All values are copied from the manuscript; nothing is recalculated here.
+Normal feeder allocations follow the coordinated schedule on E-601.
 """
 import sys
 from pathlib import Path
@@ -60,24 +60,26 @@ def e601():
              "Main bonding jumper 350 kcmil Cu, 250.28(D)",
              "GEC 3/0 Cu, reduced to No. 4 Cu at the",
              "concrete-encased electrode, 250.66(B)"], 1307, 637, 49, 24, NOTE)
-    s.line(172, 780, 1210, 780, N, 140)
+    s.line(180, 780, 1241, 780, N, 140)
     s.line(525, 750, 525, 780, N, THICK)
-    feeders = [(210, 80, 340, "METER BANK", "28 unit meters", "+ house meter"),
-               (488, 358, 617, "HP-1 · 600 A", "house panel", "2 × 500 kcmil"),
-               (745, 637, 855, "ELEV-1", "2 × 20 hp", "Art. 620 final"),
-               (972, 873, 1070, "EVSE-1", "100 A", "625.42"),
-               (1178, 1090, 1267, "ATS-O", "200 A", "Art. 702")]
+    # Each column is a distinct MSB normal feeder. ATS labels give switch ratings.
+    feeders = [(180, 87, 273, "METER BANK", "28 unit meters", "+ house meter"),
+               (368, 285, 451, "HP-1 · 600 A", "house panel", "2 × 500 kcmil"),
+               (549, 463, 635, "ELEV-1", "normal lift", "other via ATS-L"),
+               (735, 647, 823, "EVSE-1", "100 A", "625.42"),
+               (912, 835, 989, "ATS-E", "40 A switch", "to EP-1"),
+               (1077, 1001, 1153, "ATS-L", "100 A switch", "to SP-1"),
+               (1241, 1165, 1317, "ATS-O", "200 A switch", "to OP-1")]
     for x, a, b, t1, t2, t3 in feeders:
         s.line(x, 780, x, 977, N, MED)
         s.breaker(x, 888, N)
         s.box(a, 977, b, 1163, N, MED)
-        s.text(t1, (a + b) / 2, 1028, 26, TXT, bold=True)
-        s.text(t2, (a + b) / 2, 1080, 22, TXT)
-        s.text(t3, (a + b) / 2, 1125, 22, TXT)
-    s.line(210, 1163, 210, 1245, N, MED)                                    # meter bank to the dwelling feeders
-    # HP-1 to its house loads table, run midway between the feeder boxes and the tables and dropped between
-    # the EVSE-1 and ATS-O columns (Figure 4 draws this drop into the dwelling feeder schedule instead)
-    s.pline([(488, 1163), (488, 1204), (1080, 1204), (1080, 1245)], N, lw=MED)
+        s.text(t1, (a + b) / 2, 1028, 21, TXT, bold=True)
+        s.text(t2, (a + b) / 2, 1080, 18, TXT)
+        s.text(t3, (a + b) / 2, 1125, 17, TXT)
+    s.line(180, 1163, 180, 1245, N, MED)                                    # meter bank to the dwelling feeders
+    # HP-1 to the coordinated normal demand schedule.
+    s.pline([(368, 1163), (368, 1204), (1080, 1204), (1080, 1245)], N, lw=MED)
     # dwelling feeder riser schedule
     s.box(70, 1245, 977, 1595, TAB, MED)
     s.text("DWELLING FEEDER RISER · 28 feeders, 120/208 V 1Ø 3W", 100, 1300, 22, TXT, "ML", True)
@@ -88,18 +90,17 @@ def e601():
             s.text(v, c, 1351 + r * 44, 21, TAB, "ML", r == 0)
     s.line(110, 1373, 960, 1373, TAB)
     s.text("EGC increased with the conductor, 250.122(B)", 110, 1572, 21, NOTE, "ML")
-    # house loads
-    s.box(1018, 1245, 2110, 1605, TAB, MED)
-    s.text("HOUSE LOADS ON HP-1 · 149.1 kVA, 414 A", 1565, 1300, 24, TXT, bold=True)
-    hl = [("Central ASHP hot water plant", "80.0 kVA"), ("Corridor ERV and make-up air", "18.0 kVA"),
-          ("Domestic water booster, 2 × 10 hp", "14.5 kVA"), ("Garage and cellar exhaust", "8.0 kVA"),
-          ("Common-area and egress lighting", "7.5 kVA"), ("Security, IT, BMS, machine cooling", "4.0 kVA")]
-    for i, (a, b) in enumerate(hl):
-        s.text(a, 1060, 1353 + i * 35, 21, TAB, "ML")
-        s.text(b, 1678, 1353 + i * 35, 21, TAB, "ML")
-    s.lines(["Elevators, EVSE and", "fire alarm are not", "part of HP-1. Fire", "alarm is line side."],
-            1843, 1353, 35, 20, NOTE)
-    s.text("Other loads: amenity 6.0; receptacles 6.0; sump 3.0; cellar lighting 2.1 kVA", 1060, 1577, 20, NOTE, "ML")
+    s.box(1018, 1245, 2110, 1650, TAB, MED)
+    s.text("HP-1 AND TRANSFERRED HOUSE LOADS · NORMAL DEMAND", 1060, 1290, 23, TXT, "ML", True)
+    s.lines(["HP-1 assigned: DHW module + backup 50.0; exhaust 8.0;",
+             "amenity 6.0; cellar / service lighting 2.1 = 66.1 kVA subtotal.",
+             "OP-1 assigned: one DHW module, 30.0 kVA planning allowance.",
+             "Shared allowances: ventilation 18.0; booster duty 14.5; lighting 7.5;",
+             "controls / cooling 4.0; receptacles 6.0; sump / ejector 3.0 = 53.0 kVA.",
+             "149.1 kVA across panels. Final HP-1 demand and current pending circuit data.",
+             "EP-1: egress; SP-1: accessible lift and auxiliaries; OP-1: optional loads.",
+             "See E-602 for transferred loads and generator operating kW."],
+            1060, 1335, 39, 21, TAB)
     return s.finish(OUT / "E-601_Normal_One_Line.dxf")
 
 
@@ -411,7 +412,7 @@ def e100():
                                         (1105, 1188, E, "ATS-FA + FDS", "primary line side", 20, 34)):
         s.box(925, y0, 1163, y1, lay, MED)
         s.text(t1, 1044, y0 + d1, 22, TXT, bold=True)
-        s.text(t2, 1044, y1 - d2, 18, TXT)
+        s.text(t2 if t1.startswith("ATS-FA") else t2 + " · N: MSB-1", 1044, y1 - d2, 17, TXT)
     s.box(1182, 765, 1597, 1200, E, THICK)
     s.text("GENERATOR ROOM", 1390, 807, 24, TXT, bold=True)
     s.box(1210, 885, 1570, 1000, E, MED)
