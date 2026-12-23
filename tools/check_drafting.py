@@ -34,10 +34,12 @@ FONT_DIRS = [Path("/System/Library/Fonts/Supplemental"), Path("/Library/Fonts"),
 FONT_FILES = {"ETXT": ["Arial.ttf", "arial.ttf"], "ETXT-B": ["Arial Bold.ttf", "arialbd.ttf"]}
 
 # layers whose open line ends are meant to land on something
-CONNECT = {"E-POWR-NORM", "E-POWR-EMER", "E-POWR-LRSB", "E-POWR-OPSB", "E-POWR-FA",
-           "E-POWR-LINE", "E-GRND"}
+CONNECT = {c + w for c in ("E-POWR-NORM", "E-POWR-EMER", "E-POWR-LRSB", "E-POWR-OPSB") for w in ("", "-MAIN", "-BUSS")} | \
+          {"E-POWR-FA", "E-POWR-LINE", "E-POWR-FEED", "E-GRND"}
 # layers that count as a valid landing for a power line (equipment, boxes, other conductors)
-LANDING_EXCLUDE = {"A-FLOR-STRS", "A-ANNO-DIMS", "A-WALL", "A-WALL-INTR", "G-TTLB", "A-ROOM-ZONE"}
+SHEET_FRAME = {"G-TTLB", "G-TTLB-BORD", "G-TTLB-TRIM"}
+LANDING_EXCLUDE = {"A-FLOR-STRS", "A-FLOR-LEVL", "A-ANNO-DIMS", "A-WALL", "A-WALL-EXTR", "A-WALL-INTR",
+                   "A-ROOM-ZONE"} | SHEET_FRAME
 
 JOIN_TOL = 0.004      # in, ends closer than this (after line widths) are joined
 NEAR = 0.35           # in, a miss closer than this is reported as a GAP
@@ -161,7 +163,7 @@ class SheetGeo:
         msp = doc.modelspace()
         self.s = 2.0 * doc.header.get("$LTSCALE", 0.5)
         lay_lw = {l.dxf.name: l.dxf.lineweight for l in doc.layers}
-        border = [e for e in msp.query("LWPOLYLINE[layer=='G-TTLB']")]
+        border = [e for e in msp.query("LWPOLYLINE") if e.dxf.layer in SHEET_FRAME]
         xs = [p[0] for e in border for p in e.get_points("xy")]
         ys = [p[1] for e in border for p in e.get_points("xy")]
         self.ox, self.oy = min(xs), min(ys)
@@ -447,7 +449,7 @@ def check(g):
             if r[0] < b[0] or r[1] < b[1] or r[2] > b[2] or r[3] > b[3]:
                 add("EDGE", (cx, cy), "text runs past the drawing border or into the title block", text=t["s"])
         inside = [q for q in g.rects if q["r"][0] < cx < q["r"][2] and q["r"][1] < cy < q["r"][3]
-                  and q["layer"] not in ("G-TTLB",)]
+                  and q["layer"] not in SHEET_FRAME]
         if not inside:
             continue
         q = min(inside, key=lambda q: (q["r"][2] - q["r"][0]) * (q["r"][3] - q["r"][1]))
