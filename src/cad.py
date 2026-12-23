@@ -14,29 +14,66 @@ MARGIN = 0.5
 
 # name: (ACI colour, linetype, lineweight in 1/100 mm)
 LAYERS = {
-    "E-POWR-NORM":   (5, "CONTINUOUS", 50),   # normal power, blue
-    "E-POWR-EMER":   (1, "CONTINUOUS", 50),   # Art. 700 / generator, red
-    "E-POWR-LRSB":   (40, "CONTINUOUS", 50),  # Art. 701, olive/orange
-    "E-POWR-OPSB":   (94, "CONTINUOUS", 50),  # Art. 702, green
-    "E-POWR-FA":     (1, "DASHED", 35),       # fire alarm line-side source
-    "E-POWR-LINE":   (5, "DASHED", 35),       # normal source to ATS, dashed
-    "E-GRND":        (94, "DASHED", 35),      # grounding electrode ring
-    "E-DEVC":        (5, "CONTINUOUS", 25),   # devices, receptacles, panels
-    "E-LITE":        (5, "CONTINUOUS", 25),
-    "E-LITE-EMER":   (1, "CONTINUOUS", 25),
-    "E-FIRE":        (1, "CONTINUOUS", 25),
-    "E-ANNO-TEXT":   (7, "CONTINUOUS", 18),
-    "E-ANNO-NOTE":   (8, "CONTINUOUS", 18),
-    "E-ANNO-TABL":   (7, "CONTINUOUS", 18),
-    "A-WALL":        (7, "CONTINUOUS", 50),
-    "A-WALL-INTR":   (7, "CONTINUOUS", 30),
-    "A-AREA-IDEN":   (8, "CONTINUOUS", 18),
-    "A-FLOR-STRS":   (8, "CONTINUOUS", 13),
-    "A-ANNO-DIMS":   (8, "CONTINUOUS", 18),
-    "A-ROOM-ZONE":   (8, "DASHED2", 25),
-    "G-TTLB":        (7, "CONTINUOUS", 50),
-    "G-TTLB-TEXT":   (7, "CONTINUOUS", 18),
+    "E-POWR-NORM":      (5, "CONTINUOUS", 60),    # normal power, blue
+    "E-POWR-NORM-MAIN": (5, "CONTINUOUS", 100),   # service and main equipment
+    "E-POWR-NORM-BUSS": (5, "CONTINUOUS", 140),   # buses, risers, service conductors
+    "E-POWR-EMER":      (1, "CONTINUOUS", 60),    # Art. 700 / generator, red
+    "E-POWR-EMER-MAIN": (1, "CONTINUOUS", 100),
+    "E-POWR-EMER-BUSS": (1, "CONTINUOUS", 140),
+    "E-POWR-LRSB":      (40, "CONTINUOUS", 60),   # Art. 701, olive/orange
+    "E-POWR-LRSB-MAIN": (40, "CONTINUOUS", 100),
+    "E-POWR-LRSB-BUSS": (40, "CONTINUOUS", 140),
+    "E-POWR-OPSB":      (94, "CONTINUOUS", 60),   # Art. 702, green
+    "E-POWR-OPSB-MAIN": (94, "CONTINUOUS", 100),
+    "E-POWR-OPSB-BUSS": (94, "CONTINUOUS", 140),
+    "E-POWR-FA":        (1, "DASHED", 60),        # fire alarm line-side source
+    "E-POWR-LINE":      (5, "DASHED", 60),        # normal source to ATS, dashed
+    "E-POWR-FEED":      (5, "DASHED", 35),        # dwelling feeders above the corridor ceiling
+    "E-GRND":           (200, "DASHED", 60),      # grounding electrode conductor and ring, purple
+    "E-DEVC":           (5, "CONTINUOUS", 25),    # devices, receptacles, panels
+    "E-LITE":           (5, "CONTINUOUS", 25),
+    "E-LITE-EMER":      (1, "CONTINUOUS", 25),
+    "E-FIRE":           (1, "CONTINUOUS", 25),
+    "E-ANNO-TEXT":      (7, "CONTINUOUS", 18),
+    "E-ANNO-NOTE":      (8, "CONTINUOUS", 18),
+    "E-ANNO-TABL":      (7, "CONTINUOUS", 18),
+    "E-ANNO-TABL-OTLN": (7, "CONTINUOUS", 60),    # table outlines and heavy rules
+    "A-WALL":           (7, "CONTINUOUS", 35),
+    "A-WALL-EXTR":      (7, "CONTINUOUS", 70),    # outside face of the exterior walls
+    "A-WALL-INTR":      (7, "CONTINUOUS", 30),
+    "A-AREA-IDEN":      (8, "CONTINUOUS", 18),
+    "A-AREA-OTLN":      (8, "CONTINUOUS", 60),    # boxes for spaces and non-electrical equipment
+    "A-FLOR-STRS":      (8, "CONTINUOUS", 13),
+    "A-FLOR-LEVL":      (8, "CONTINUOUS", 35),    # floor lines on the riser diagram
+    "A-ANNO-DIMS":      (8, "CONTINUOUS", 18),
+    "A-ROOM-ZONE":      (8, "DASHED2", 25),
+    "G-TTLB":           (7, "CONTINUOUS", 50),
+    "G-TTLB-BORD":      (7, "CONTINUOUS", 70),
+    "G-TTLB-TRIM":      (7, "CONTINUOUS", 25),
+    "G-TTLB-TEXT":      (7, "CONTINUOUS", 18),
 }
+
+# Every entity plots ByLayer. A primitive drawn heavier than its layer moves to the
+# companion layer that carries that weight; a weight with no companion is an error.
+WEIGHT_SUFFIX = {100: "-MAIN", 140: "-BUSS"}
+
+
+def weighted(layer, lw):
+    """Layer name for line work of weight lw (None: the layer's own weight)."""
+    if lw is None or lw == LAYERS[layer][2]:
+        return layer
+    name = layer + WEIGHT_SUFFIX.get(lw, f"-{lw}")
+    if name not in LAYERS or LAYERS[name][2] != lw:
+        raise ValueError(f"no layer carries weight {lw} for {layer}")
+    return name
+
+
+# Revisions of the set, newest last; the title block prints all of them.
+REVISIONS = [
+    ("0", "2026-12-09", "First issue"),
+    ("1", "2026-12-10", "Coordination after review"),
+    ("2", "2026-12-22", "Risers by class, E-100 routes, unit plan devices"),
+]
 
 
 class Sheet:
@@ -73,17 +110,13 @@ class Sheet:
         return (x, y)
 
     # ---- primitives (pixel coordinates) ----------------------------------
-    def line(self, x0, y0, x1, y1, layer, lw=None):
-        a = {"layer": layer}
-        if lw is not None:
-            a["lineweight"] = lw
-        self.msp.add_line(self.P(x0, y0), self.P(x1, y1), dxfattribs=a)
+    def line(self, x0, y0, x1, y1, layer, lw=None, ltscale=1.0):
+        self.msp.add_line(self.P(x0, y0), self.P(x1, y1),
+                          dxfattribs={"layer": weighted(layer, lw), "ltscale": ltscale})
 
-    def pline(self, pts, layer, closed=False, lw=None):
-        a = {"layer": layer}
-        if lw is not None:
-            a["lineweight"] = lw
-        self.msp.add_lwpolyline([self.P(*p) for p in pts], close=closed, dxfattribs=a)
+    def pline(self, pts, layer, closed=False, lw=None, ltscale=1.0):
+        self.msp.add_lwpolyline([self.P(*p) for p in pts], close=closed,
+                                dxfattribs={"layer": weighted(layer, lw), "ltscale": ltscale})
 
     def box(self, x0, y0, x1, y1, layer, lw=None, fill=None):
         self.pline([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], layer, closed=True, lw=lw)
@@ -149,19 +182,18 @@ class Sheet:
         def Q(px, py):  # paper inches -> model
             return (ox + px * s, oy + py * s)
 
-        def R(a, b, c, d, lw=50):
-            m.add_lwpolyline([Q(a, b), Q(c, b), Q(c, d), Q(a, d)], close=True,
-                             dxfattribs={"layer": "G-TTLB", "lineweight": lw})
+        def R(a, b, c, d, layer="G-TTLB"):
+            m.add_lwpolyline([Q(a, b), Q(c, b), Q(c, d), Q(a, d)], close=True, dxfattribs={"layer": layer})
 
         def T(txt, px, py, h, bold=False, align=TA.MIDDLE_LEFT):
             t = m.add_text(txt, dxfattribs={"layer": "G-TTLB-TEXT", "height": h * s,
                                             "style": "ETXT-B" if bold else "ETXT", "width": 0.82})
             t.set_placement(Q(px, py), align=align)
 
-        R(0, 0, SHEET_W, SHEET_H, 25)
-        R(0.25, 0.25, SHEET_W - 0.25, SHEET_H - 0.25, 70)
+        R(0, 0, SHEET_W, SHEET_H, "G-TTLB-TRIM")
+        R(0.25, 0.25, SHEET_W - 0.25, SHEET_H - 0.25, "G-TTLB-BORD")
         tx0 = SHEET_W - 0.25 - TB_W
-        R(tx0, 0.25, SHEET_W - 0.25, SHEET_H - 0.25, 50)
+        R(tx0, 0.25, SHEET_W - 0.25, SHEET_H - 0.25)
         cx = tx0 + 0.2
         rows = [
             (23.1, "PROJECT", True, 0.12),
@@ -185,6 +217,13 @@ class Sheet:
             T(txt, cx, y, h, b)
         for yy in (21.85, 20.45, 19.55, 18.4):
             m.add_line(Q(tx0, yy), Q(SHEET_W - 0.25, yy), dxfattribs={"layer": "G-TTLB"})
+        # revision table, newest on top, above the sheet title
+        ry = 4.6 + 0.3 * (len(REVISIONS) + 1)
+        for i in range(len(REVISIONS) + 1):
+            m.add_line(Q(tx0, ry - 0.3 * i), Q(SHEET_W - 0.25, ry - 0.3 * i), dxfattribs={"layer": "G-TTLB"})
+        for i, row in enumerate([("REV.", "DATE", "DESCRIPTION")] + REVISIONS[::-1]):
+            for px, v in zip((cx, cx + 0.5, cx + 1.45), row):
+                T(v, px, ry - 0.15 - 0.3 * i, 0.1, i == 0)
         # lower block
         m.add_line(Q(tx0, 4.6), Q(SHEET_W - 0.25, 4.6), dxfattribs={"layer": "G-TTLB"})
         m.add_line(Q(tx0, 2.2), Q(SHEET_W - 0.25, 2.2), dxfattribs={"layer": "G-TTLB"})
@@ -197,6 +236,7 @@ class Sheet:
         T("SCALE: " + self.scale_label, cx, 2.45, 0.11)
         T("SHEET", cx, 1.95, 0.11, True)
         T(self.number, cx + 2.35, 1.15, 0.55, True, TA.MIDDLE_CENTER)
+        T(f"REV. {REVISIONS[-1][0]}   {REVISIONS[-1][1]}", cx, 0.68, 0.09)
         T("DRAWN: K. Fahrier   AutoCAD Electrical 2027", cx, 0.45, 0.09)
         if notes_bottom:
             for i, n in enumerate(notes_bottom):

@@ -21,13 +21,17 @@ E-100, E-601 and E-602 show MSB-1 as the normal source of ATS-E, ATS-L and ATS-O
 The service calculation carries the 149.1 kVA house allowance once across its distribution panels.
 E-601 identifies the portion assigned to HP-1 and the allocations pending circuit data.
 The [house load reconciliation](docs/house-load-reconciliation.md) traces the normal panel for
-each group and distinguishes generator operating loads from normal demand. Deliberate departures
-from the manuscript figures are documented in the [audit log](docs/AUDIT_LOG.md).
+each group and distinguishes generator operating loads from normal demand. E-501 draws one riser for
+each of those panels. Deliberate departures from the manuscript figures are documented in the
+[audit log](docs/AUDIT_LOG.md).
 
 ## Pipeline
 1. `src/sheets.py` writes `dxf/*.dxf` (AutoCAD 2018 DXF, inches, ARCH D 36x24 border and title block,
    NCS-style layers such as `E-POWR-NORM`, `E-POWR-EMER`, `E-POWR-LRSB`, `E-POWR-OPSB`, `A-WALL`).
    Plans are drawn at true size in inches; diagrams at 1:1 paper size.
+   Colour, linetype and lineweight come from the layer: main equipment and buses are on companion layers
+   such as `E-POWR-NORM-MAIN` and `E-POWR-NORM-BUSS`. The revision table in the title block is `REVISIONS`
+   in `src/cad.py`.
 2. `src/preview.py` renders `preview/*.png` for checking without AutoCAD.
 3. In the Windows VM, `acad\build_set.bat` uses AutoCAD's headless `accoreconsole.exe` to save
    each sheet as DWG (`acad\to_dwg.scr`) and plot a colour PDF with DWG To PDF on ARCH D

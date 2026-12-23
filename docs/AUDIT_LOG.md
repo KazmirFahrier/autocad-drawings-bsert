@@ -92,3 +92,35 @@ The confirmed normal source for ATS-O is MSB-1. E-601 shows distinct MSB-1 feede
 The house load reconciliation documents the normal circuit assignments, one planning assumption for the split DHW plant and six shared allowances requiring individual load data. The drawings withdraw the 414 A HP-1 claim. The common service allowance still sums to 226.4 kVA. Generator operating loads remain on E-602.
 
 AutoCAD 2027 regenerated both revised DWGs and their PDF plots. The combined set has seven ARCH D pages. The manuscript and plotted value checks passed. The strict drafting check returned zero findings, with 22 advisory loose ends. The two revised sheets were visually checked in the combined PDF.
+
+## 2026-12-22, revision 2: risers by class, service plan routes and unit plan devices
+
+Changed on the sheets:
+
+- E-501: one red riser stood for both ATS-E and ATS-L, one roof box held the elevators and the ventilation units, and one cellar box held garage exhaust and egress lighting. Each panel now has its own riser: HP-1, OP-1 (ATS-O), the ELEV-1 feeder, SP-1 (ATS-L) and EP-1 (ATS-E). The roof is split into ventilation and elevator overhead, and the cellar into one box per feeding panel. The assignments follow `docs/house-load-reconciliation.md`. The SP-1 riser runs to the roof because it carries the accessible elevator. HP-1's normal lighting taps are named in a note, not drawn.
+- E-100: the fire alarm primary line crossed Stair B, the fire pump room and the generator room, and began about 8 ft from the service conductors. It now taps the service conductors ahead of the CT cabinet, passes a fused disconnect in the meter room and runs along the corridor to ATS-FA. ATS-FA moves to the top of the transfer device room.
+- E-100: added the CT cabinet shown on E-601, the SPD connection (the SPD now sits beside MSB-1), and the GEN-1 lines to ATS-L and ATS-O shown on E-602. HP-1 and the meter bank shift to make room.
+- E-100: the ground ring is drawn outside the exterior walls, with the grounding electrode conductor from MSB-1. Grounding has its own color, and the legend now lists Article 702 and the fire alarm primary source.
+- E-601: the grounding note gives the ring and the concrete-encased electrode, bonded together. The feeder table says that the 2 BR units govern its 100 A column.
+- E-602: one breaker for each class between the generator bus and ATS-E, ATS-L and ATS-O, with a note that the coordination study is pending. The fire alarm primary line is red and dashed, as on E-601 and E-100. The legend samples match the lines on the sheet.
+- E-101: the dwelling feeders move from the transfer switch source layer to their own layer, `E-POWR-FEED`, and the legend no longer calls them a tap.
+- E-201: receptacles stand on the walls. The den's long wall and the living room's upper wall had none. The largest gap along a wall line is now 11.7 ft in the den, 9.6 ft in the living room, 11.5 ft in bedroom 1 and 11.4 ft in bedroom 2, against the 12 ft that 210.52(A)(1) implies. Added the microwave circuit that the load calculation carries, and a key plan that says how the sheet is turned relative to E-101.
+- E-001: the standard method dwelling contribution is 352.9 kVA (352,854 VA in the supplement). Table 1 of the manuscript still prints 352.8.
+- All sheets: a revision table in the title block. Lineweights are set by layer; 194 of 450 lines and polylines carried their own before.
+
+Deviations from the manuscript figures, made on purpose: the risers and boxes on E-501 (Figure 5), the fire alarm route, the ring and the equipment positions on E-100 (Figure 2), the class breakers on E-602 (Figure 8) and the device positions on E-201 (Figure 6). The manuscript was not changed.
+
+Checks:
+
+- `tools/check_drafting.py --strict` on the new DXFs: 0 findings, 25 advisory loose ends. This run used Liberation Sans scaled to Arial's cap height, because Arial was not available. Run it once more on a machine with Arial.
+- `tools/check_values.py` expects the new text. Its checks pass against the text in the new DXFs. It reads `pdf/`, so it reports missing values until the PDFs are plotted again.
+- The previews are rendered from the DXFs with the same substitute font.
+
+Open:
+
+- `dwg/`, `pdf/`, the combined PDF and `preview/AutoCAD_PDF_contact_sheet.png` still show revision 1. Rebuild them in AutoCAD 2027 with `acad\build_set.bat`, then run `acad\audit_all.bat` and both checkers.
+- E-100: equipment boxes are not to scale, and working space is not shown. Needs manufacturer dimensions.
+- E-601 and E-100: HP-1 stays at 600 A until circuit schedules exist.
+- E-602: breaker ratings and selective coordination (700.32, 701.32) need a study.
+- E-001 and E-201: confirm the conductor resistance basis of the voltage drop values (Chapter 9, Table 8 or Table 9).
+- E-201: the unit is still drawn turned relative to E-101, and doors are not drawn.
