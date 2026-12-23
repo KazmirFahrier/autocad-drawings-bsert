@@ -122,5 +122,5 @@ Open:
 - E-100: equipment boxes are not to scale, and working space is not shown. Needs manufacturer dimensions.
 - E-601 and E-100: HP-1 stays at 600 A until circuit schedules exist.
 - E-602: breaker ratings and selective coordination (700.32, 701.32) need a study.
-- Conductor resistance: the voltage drop values follow the manuscript. It cites Chapter 9 Table 9, but the values reproduce with Table 8.
+- E-001 and E-201: confirm the conductor resistance basis of the voltage drop values (Chapter 9, Table 8 or Table 9).
 - E-201: the unit is still drawn turned relative to E-101, and doors are not drawn.
